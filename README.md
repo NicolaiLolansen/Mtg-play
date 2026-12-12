@@ -1,7 +1,7 @@
 # Commander table
 
 Play a game of Commander (EDH) in your browser against bots:
-**https://nicolailolansen.github.io/mtg-play/**
+**https://nicolailolansen.github.io/Mtg-play/**
 
 This repository holds only the built static site, served by GitHub Pages. It is deployed
 automatically from the game's source; please don't edit it by hand.
