@@ -1,6 +1,7 @@
-// Offline shell for the installed app. Same-origin files (hashed, so immutable) are cached as they
-// are used; the page itself is network-first so a new deploy shows up on the next visit. Card
-// pictures are kept in their own small cache.
+// Offline shell for the installed app. Built files (hashed) and pictures (named by card) never
+// change, so they are answered from the cache; src/offline.ts fetches and clears the built ones.
+// The page and its data (prices, combos) are network-first, so a new deploy shows up on the next
+// visit. Scryfall's pictures are kept in their own small cache.
 const SHELL = "table-shell-v1";
 const PICTURES = "table-pictures-v1";
 const MAX_PICTURES = 400;
@@ -28,19 +29,23 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin === self.location.origin) {
     const page = req.mode === "navigate";
+    const fixed = /\/(assets|pictures|icons)\//.test(url.pathname);
     event.respondWith(
       (async () => {
         const cache = await caches.open(SHELL);
-        if (page) {
+        if (!fixed) {
           try {
             const fresh = await fetch(req);
-            cache.put(req, fresh.clone());
+            if (fresh.ok) cache.put(req, fresh.clone());
             return fresh;
           } catch {
-            return (await cache.match(req)) || (await cache.match("./")) || Response.error();
+            return (
+              (await cache.match(req)) || (page && (await cache.match("./"))) || Response.error()
+            );
           }
         }
-        const hit = await cache.match(req);
+        // The same bytes whoever asks, so what the server says it varies by doesn't matter.
+        const hit = await cache.match(req, { ignoreVary: true });
         if (hit) return hit;
         const fresh = await fetch(req);
         if (fresh.ok) cache.put(req, fresh.clone());
