@@ -13,10 +13,16 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <title>Commander table</title>
     <meta name="claude:search" content="A Magic: The Gathering Commander game played in the browser against up to three bots. Pick a preset deck or paste a list, then play turns by clicking cards, attacking and blocking. Dark card-table layout with each player's board, the stack and a game log." />
-    <script type="module" crossorigin src="./assets/index-CF_X48Ys.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BcE5jSIA.css">
+    <style>html:has(.boot){background:#1f3d31}.boot{place-items:center;display:grid;position:fixed;inset:0}.boot svg{filter:drop-shadow(1px 4px #10231b);height:132px;transform:rotate(-9deg)}</style>
+    <script type="module" crossorigin src="./assets/index-DwyZA81l.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DA-oPQt8.css">
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Shown until the app has loaded, then replaced by it. The drawing is src/mark.svg. -->
+    <div id="root">
+      <div class="boot" role="status" aria-label="Loading">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 170"><title>Commander</title><rect width="122" height="170" rx="6" fill="#2a1d13"/><rect x="8" y="8" width="106" height="154" rx="2" fill="none" stroke="#c9a24d" stroke-width="3"/><path fill="#c9a24d" fill-rule="evenodd" d="M61 45 90 85 61 125 32 85ZM61 66 47 85 61 104 75 85ZM61 17 69 28 61 39 53 28ZM61 131 69 142 61 153 53 142ZM23 74 31 85 23 96 15 85ZM99 74 107 85 99 96 91 85Z"/></svg>
+      </div>
+    </div>
   </body>
 </html>
