@@ -1,0 +1,1041 @@
+{
+  "464-781": [
+    [
+      "Fraying Sanity on the battlefield",
+      "Traumatize in your hand",
+      "Fraying Sanity is attached to an opponent."
+    ],
+    "{3}{U}{U}",
+    [
+      "Cast Traumatize by paying {3}{U}{U}, causing an opponent to mill half their library, rounded down.",
+      "At the beginning of your end step, Fraying Sanity triggers, causing the opponent to mill cards equal to the number of cards put into their graveyard this turn."
+    ]
+  ],
+  "193-2369-3908": [
+    [
+      "Aminatou, the Fateshifter on the battlefield (with three or more loyalty counters)",
+      "Spark Double on the battlefield",
+      "Oath of Teferi on the battlefield"
+    ],
+    "",
+    [
+      "Activate Aminatou's second loyalty ability by removing a loyalty counter from them, blinking a permanent you own.",
+      "Activate Aminatou's second loyalty ability by removing a loyalty counter from them, blinking Spark Double and choosing to have it enter as a non-legendary copy of Aminatou.",
+      "Activate Spark Double's second loyalty ability by removing a loyalty counter from it, blinking a permanent you own.",
+      "Activate Spark Double's second loyalty ability by removing a loyalty counter from it, blinking Aminatou.",
+      "Repeat."
+    ]
+  ],
+  "4682-6753-7890": [
+    [
+      "Gleaming Splendor on the battlefield",
+      "Smothering Tithe on the battlefield",
+      "Exalted Sunborn on the battlefield",
+      "At least two opponents cannot pay for Smothering Tithe's trigger."
+    ],
+    "{2}{W}",
+    [
+      "Activate Gleaming Splendor by paying {2}{W}, causing two opponents to each draw a card.",
+      "Smothering Tithe triggers twice, creating four Treasure tokens due to Exalted Sunborn",
+      "Activate three Treasures by tapping and sacrificing them, adding {2}{W}.",
+      "Repeat any number of times.",
+      "Once you have near-infinite Treasure tokens, you may repeat the loop targeting yourself as one of the players in step 1, drawing any number of cards."
+    ]
+  ],
+  "392-5078-5901": [
+    [
+      "Birgi, God of Storytelling // Harnfel, Horn of Bounty on the battlefield",
+      "Sensei's Divining Top on the battlefield",
+      "Artist's Talent on the battlefield",
+      "Artist's Talent is at least level 2."
+    ],
+    "",
+    [
+      "Activate Sensei's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.",
+      "Activate Harnfel by discarding a card, exiling the top two cards of your library and allowing you to cast them this turn.",
+      "Cast Sensei's Divining Top from exile by paying {0}.",
+      "Repeat."
+    ]
+  ],
+  "770-2397-3821": [
+    [
+      "Peregrine Drake in your hand",
+      "Panharmonicon on the battlefield",
+      "Man-o'-War in your hand",
+      "You control lands that can produce at least {3}{U}."
+    ],
+    "{4}{U}",
+    [
+      "Cast Peregrine Drake by paying {4}{U}.",
+      "When Peregrine Drake enters the battlefield, it triggers itself twice due to Panharmonicon.",
+      "Resolve one Peregrine Drake trigger, untapping five lands.",
+      "Activate those lands by tapping them to add at least {3}{U}.",
+      "Resolve the remaining Peregrine Drake trigger, untapping five lands.",
+      "Activate those lands by tapping them to add at least {3}{U}.",
+      "Cast Man-o'-War by paying {2}{U}.",
+      "When Man-o'-War enters the battlefield, it triggers itself twice due to Panharmonicon, returning itself and Peregrine Drake from the battlefield to your hand.",
+      "Repeat.",
+      "If you can produce at least one additional mana in step 4, this combo produces infinite mana."
+    ]
+  ],
+  "624-3542": [
+    [
+      "Palinchron on the battlefield",
+      "Phantasmal Image in your hand",
+      "You control up to seven lands that can tap to produce at least {4}{U}{U}{U}."
+    ],
+    "",
+    [
+      "Activate up to seven lands you control by tapping them, adding at least {4}{U}{U}{U}.",
+      "Cast Phantasmal Image by paying {1}{U}, choosing to have it enter the battlefield as a copy of Palinchron.",
+      "Phantasmal Image enters the battlefield, untapping up to seven lands.",
+      "Activate Phantasmal Image by paying {2}{U}{U}, returning it from the battlefield to your hand.",
+      "Repeat."
+    ]
+  ],
+  "3373-5944": [
+    [
+      "Astarion, the Decadent on the battlefield",
+      "Unstoppable Slasher on the battlefield (without summoning sickness)",
+      "An opponent cannot block Unstoppable Slasher."
+    ],
+    "",
+    [
+      "Deal combat damage to an opponent using Unstoppable Slasher. It's first ability then triggers, causing that opponent to lose half their life total rounded up",
+      "At the beginning of your end step, Astarion triggers, causing the opponent to lose life equal to the life they lost this turn.",
+      "The opponent targeted in step 1 loses the game due to having 0 or less life."
+    ]
+  ],
+  "2396-4703": [
+    [
+      "Brallin, Skyshark Rider on the battlefield",
+      "Ophidian Eye on the battlefield",
+      "Ophidian Eye attached to Brallin.",
+      "You have a number of cards in hand greater than your maximum hand size."
+    ],
+    "",
+    [
+      "During your cleanup step, discard to your maximum hand size.",
+      "Brallin triggers for each card discarded, getting a +1/+1 counter and dealing 1 damage to each opponent.",
+      "Ophidian Eye triggers, causing you to draw a card for each damage dealt.",
+      "Pass priority, moving to an additional cleanup step.",
+      "Repeat until you have no cards left in library or have won the game."
+    ]
+  ],
+  "328-2292-5220-6900": [
+    [
+      "Mortuary on the battlefield",
+      "Gray Merchant of Asphodel in your hand or in your library (on top of your library)",
+      "Viscera Seer on the battlefield",
+      "Gwenom, Remorseless on the battlefield",
+      "Your life total is at least 6 if Gray Merchant is on the top of your library, or you have {3}{B}{B} available otherwise.",
+      "Gwenom has attacked this turn."
+    ],
+    "",
+    [
+      "Cast Gray Merchant either from your hand by paying {3}{B}{B} or from the top of your library by paying 5 life.",
+      "When Gray Merchant enters, it triggers, causing each opponent to lose life equal to your devotion to black and causing you to gain life equal to the life lost this way.",
+      "Activate Viscera Seer by sacrificing Gray Merchant.",
+      "When Gray Merchant dies, Mortuary triggers, putting Gray Merchant from your graveyard onto the top of your library.",
+      "Resolve the Viscera Seer ability.",
+      "Repeat."
+    ]
+  ],
+  "865-2429-2438": [
+    [
+      "Mahadi, Emporium Master on the battlefield",
+      "Revel in Riches on the battlefield",
+      "Carrion Feeder on the battlefield",
+      "You control at least ten in any combination of Treasures and/or creatures."
+    ],
+    "",
+    [
+      "At the beginning of your end step, Mahadi triggers.",
+      "Holding priority, activate Carrion Feeder by sacrificing any creature you control, putting a +1/+1 counter on Carrion Feeder.",
+      "Repeat step 2 until you control no creatures.",
+      "Resolve the Mahadi trigger from step 1, creating a Treasure token for each creature that died this turn.",
+      "At the beginning of your next upkeep, Revel in Riches triggers, causing you to win the game."
+    ]
+  ],
+  "1247-3918-4002": [
+    [
+      "Trazyn the Infinite on the battlefield (without summoning sickness)",
+      "Pili-Pala in your graveyard",
+      "Sceptre of Eternal Glory in your graveyard",
+      "You control three or more lands that share a name."
+    ],
+    "",
+    [
+      "Activate Trazyn using Sceptre of Eternal Glory's ability by tapping it, adding three mana of any color.",
+      "Activate Trazyn using Pili-Pala's ability by paying {2} and untapping it, adding one mana of any color.",
+      "Repeat."
+    ]
+  ],
+  "1084-4279-7452": [
+    [
+      "Yawgmoth, Thran Physician on the battlefield",
+      "Cauldron of Essence on the battlefield",
+      "Flourishing Defenses on the battlefield",
+      "You control at least one additional creature.",
+      "Your life total is at least 2.",
+      "An opponent controls a creature."
+    ],
+    "",
+    [
+      "Activate Yawgmoth by paying 1 life and sacrificing a creature, targeting any creature an opponent controls.",
+      "When the sacrificed creature dies, Cauldron of Essence triggers, causing you to gain 1 life and each opponent to lose 1 life",
+      "Resolve the Yawgmoth ability, putting a -1/-1 counter on a creature an opponent controls, and causing you to draw a card.",
+      "Flourishing Defenses triggers, creating a creature token.",
+      "Repeat."
+    ]
+  ],
+  "851-2157-2598": [
+    [
+      "Romana II in your hand or in the command zone",
+      "The Sixth Doctor on the battlefield",
+      "Adrix and Nev, Twincasters in your hand",
+      "You have not copied a spell using The Sixth Doctor this turn."
+    ],
+    "{3}{W} plus commander tax if applicable the first turn, and {4}{G}{U} the second turn",
+    [
+      "Cast Romana II either from your hand or from the command zone by paying {3}{W} plus commander tax, if applicable.",
+      "The Sixth Doctor triggers, creating a token copy of Romana II that isn't legendary.",
+      "During another turn, cast Adrix and Nev by paying {2}{G}{U}.",
+      "The Sixth Doctor triggers, creating a token copy of Adrix and Nev that isn't legendary.",
+      "Resolve the Adrix and Nev spell.",
+      "Activate a Romana II by paying {1} and tapping it, creating four token copies of the Adrix and Nev token that aren't legendary.",
+      "Activate the other Romana II by paying {1} and tapping it, creating 64 token copies of the Adrix and Nev token that aren't legendary.",
+      "Whenever you create a token from this point on, you will create 2^70 times as many of those tokens due to the 70 Adrix and Nev's you control."
+    ]
+  ],
+  "2577-4716-5670": [
+    [
+      "Warren Soultrader on the battlefield",
+      "Gravecrawler on the battlefield",
+      "Prosperous Innkeeper on the battlefield",
+      "Your life total is at least 2."
+    ],
+    "",
+    [
+      "Activate Warren Soultrader by paying 1 life and sacrificing Gravecrawler, creating a Treasure token.",
+      "Activate the Treasure by tapping and sacrificing it, adding {B}.",
+      "Cast Gravecrawler from your graveyard by paying {B}.",
+      "When Gravecrawler enters, Prosperous Innkeeper triggers, causing you to gain 1 life.",
+      "Repeat."
+    ]
+  ],
+  "2290-7743": [
+    [
+      "Spike Feeder on the battlefield",
+      "Heroic Feast on the battlefield",
+      "Spike feeder has at least two +1/+1 counters on it."
+    ],
+    "",
+    [
+      "Activate Spike Feeder's second ability, removing a +1/+1 counter from Spike Feeder and gaining at least 2 life.",
+      "Heroic Feast triggers, putting a +1/+1 counter on Spike Feeder.",
+      "Repeat."
+    ]
+  ],
+  "1263-4871-5670-5931": [
+    [
+      "Warren Soultrader on the battlefield",
+      "Pitiless Plunderer on the battlefield",
+      "Bloodsoaked Champion on the battlefield",
+      "Funeral Room // Awakening Hall on the battlefield",
+      "Funeral Room is unlocked.",
+      "Your life total is 2 or higher.",
+      "You have attacked this turn."
+    ],
+    "",
+    [
+      "Activate Warren Soultrader by paying 1 life and sacrificing Bloodsoaked Champion.",
+      "When Bloodsoaked Champion dies, Funeral Room and Pitiless Plunderer trigger.",
+      "Resolve the Funeral Room trigger, causing you to gain 1 life and each opponent to lose 1 life.",
+      "Resolve the Pitiless Plunderer trigger, creating a Treasure token.",
+      "Resolve the Warren Soultrader ability, creating a Treasure token.",
+      "Activate the Treasures by tapping and sacrificing them, adding {1}{B}.",
+      "Activate Bloodsoaked Champion by paying {1}{B}, returning it from your graveyard to the battlefield.",
+      "Repeat."
+    ]
+  ],
+  "5088-5148-5252": [
+    [
+      "Shigeki, Jukai Visionary in your hand",
+      "Early Harvest in your hand",
+      "Regrowth in your graveyard",
+      "Basic lands you control can tap to produce at least {6}{G}{G}{G}{G}{G}."
+    ],
+    "",
+    [
+      "Activate all basic lands you control by tapping them, adding at least {6}{G}{G}{G}{G}{G}.",
+      "Cast Early Harvest by paying {1}{G}{G}, untapping all basic lands you control.",
+      "Activate Shigeki's channel ability by paying {4}{G}{G} and discarding it, returning Early Harvest and Regrowth from your graveyard to your hand.",
+      "Cast Regrowth by paying {1}{G}, returning Shigeki to your hand from your graveyard.",
+      "Repeat.",
+      "If basic lands you control can tap to produce at least {7}{G}{G}{G}{G}{G}, this combo nets infinite mana."
+    ]
+  ],
+  "2059-4050-5917": [
+    [
+      "The Jolly Balloon Man on the battlefield",
+      "Village Bell-Ringer on the battlefield",
+      "Phyrexian Altar on the battlefield"
+    ],
+    "{1}",
+    [
+      "Activate The Jolly Balloon Man by paying {1} and tapping it, creating a token copy of Village Bell-Ringer that is a 1/1 Balloon with flying and haste in addition to its other types.",
+      "When the Village Bell-Ringer token enters the battlefield, it triggers, untapping all creatures you control.",
+      "Activate Phyrexian Altar by sacrificing Village Bell-Ringer, adding at least one mana.",
+      "Repeat."
+    ]
+  ],
+  "4091-4235-5116": [
+    [
+      "Rings of Brighthearth on the battlefield",
+      "Aphetto Alchemist on the battlefield",
+      "Gilded Lotus on the battlefield",
+      "Aphetto Alchemist does not have summoning sickness."
+    ],
+    "",
+    [
+      "Activate Gilded Lotus by tapping it, adding three mana of any color.",
+      "Activate Aphetto Alchemist by tapping it.",
+      "Rings of Brighthearth triggers, allowing you to pay {2} to copy Aphetto Alchemist's ability and choose a new target for the copy.",
+      "Resolve both copies of Aphetto Alchemist's ability, untapping Aphetto Alchemist and Gilded Lotus.",
+      "Repeat.",
+      "Once you have infinite mana, you may untap any artifact or creature instead of Gilded Lotus in step 4."
+    ]
+  ],
+  "1377-2123-2292-3211-3260-4078": [
+    [
+      "K'rrik, Son of Yawgmoth on the battlefield",
+      "Buried Alive in your hand",
+      "Reanimate in your hand",
+      "Chainer, Dementia Master in your graveyard or in your library",
+      "Viscera Seer in your graveyard or in your library",
+      "Kokusho, the Evening Star in your graveyard or in your library",
+      "Your life total is at least 23.",
+      "Your devotion to black is at least ten or you have at least two opponents."
+    ],
+    "{2}",
+    [
+      "Cast Buried Alive by paying {2} and two life, searching for Chainer, Viscera Seer, and Kokusho.",
+      "Cast Reanimate by paying 2 life.",
+      "returning Chainer onto the battlefield and causing you to lose five life.",
+      "Activate Chainer by paying nine life, returning Viscera Seer from your graveyard to the battlefield as a Nightmare in addition to its other creature types.",
+      "Activate Chainer by paying nine life, returning Kokusho from your graveyard to the battlefield as a Nightmare in addition to its other creature types.",
+      "Activate Viscera Seer by sacrificing Kokusho.",
+      "Kokusho dies, causing each opponent to lose 5 life and causing you to gain life equal to the amount of life lost this way.",
+      "Resolve the Viscera Seer, scrying 1.",
+      "Repeat from step 5."
+    ]
+  ],
+  "4279-4314-5933--216": [
+    [
+      "Yawgmoth, Thran Physician on the battlefield",
+      "Popular Egotist on the battlefield",
+      "Pawn of Ulamog on the battlefield",
+      "Creature with Undying on the battlefield",
+      "The undying creature doesn't have a +1/+1 counter on it.",
+      "Your life total is 2 or higher."
+    ],
+    "",
+    [
+      "Activate Yawgmoth by paying 1 life and sacrificing the undying creature.",
+      "When the creature dies, Popular Egotist, Pawn of Ulamog and the undying creature's undying ability trigger.",
+      "Resolve the Popular Egotist trigger, causing you to gain 1 life and target opponent to lose 1 life.",
+      "Resolve the Pawn of Ulamog ability, creating a 0/1 Eldrazi Spawn creature token.",
+      "Resolve the undying trigger, returning the creature from your graveyard to the battlefield with a +1/+1 counter on it.",
+      "Resolve the Yawgmoth ability, putting a -1/-1 counter on any creature and drawing a card.",
+      "Activate Yawgmoth by paying 1 life and sacrificing another creature.",
+      "When the creature dies, Popular Egotist triggers, causing you to gain 1 life and target opponent to lose 1 life",
+      "Resolve the Yawgmoth ability, putting a -1/-1 counter on the undying creature and drawing a card.",
+      "Repeat."
+    ]
+  ],
+  "5660-5684-6294": [
+    [
+      "Metastatic Evangel on the battlefield",
+      "Evolution Witness on the battlefield (with a +1/+1 counter on it)",
+      "Marketback Walker in your hand"
+    ],
+    "",
+    [
+      "Cast Marketback Walker by paying {0}.",
+      "Marketback Walker enters and dies as a state-based action due to having 0 toughness.",
+      "Metastatic Evangel triggers, causing you to proliferate and put a +1/+1 counter on Evolution Witness.",
+      "Evolution Witness triggers, returning Marketback Walker from your graveyard to your hand.",
+      "Repeat."
+    ]
+  ],
+  "413-3055-3175": [
+    [
+      "Sun Titan on the battlefield",
+      "Blasting Station on the battlefield",
+      "Gift of Immortality on the battlefield (attached to Sun Titan)"
+    ],
+    "",
+    [
+      "Activate Blasting Station by tapping it and sacrificing Sun Titan.",
+      "When Sun Titan dies, Gift of Immortality triggers, returning Sun Titan from your graveyard to the battlefield.",
+      "When Sun Titan enters, it and Blasting Station trigger.",
+      "Resolve the Sun Titan trigger, returning Gift of Immortality from your graveyard to the battlefield attached to Sun Titan.",
+      "Resolve the Blasting Station trigger, untapping it.",
+      "Resolve the Blasting Station ability from step 1.",
+      "Repeat."
+    ]
+  ],
+  "865-997-2429": [
+    [
+      "Mahadi, Emporium Master on the battlefield",
+      "Revel in Riches on the battlefield",
+      "Woe Strider on the battlefield",
+      "You control at least ten in any combination of Treasures and/or creatures."
+    ],
+    "",
+    [
+      "At the beginning of your end step, Mahadi triggers.",
+      "Holding priority, activate Woe Strider by sacrificing any creature you control, causing you to scry 1.",
+      "Repeat step 2 until you control no creatures.",
+      "Resolve the Mahadi trigger from step 1, creating a Treasure token for each creature that died this turn.",
+      "At the beginning of your next upkeep, Revel in Riches triggers, causing you to win the game."
+    ]
+  ],
+  "2292-3284-3490-4871": [
+    [
+      "Korvold, Fae-Cursed King on the battlefield",
+      "Animation Module on the battlefield",
+      "Pitiless Plunderer on the battlefield",
+      "Viscera Seer on the battlefield",
+      "You control an additional creature."
+    ],
+    "",
+    [
+      "Activate Viscera Seer by sacrificing another creature you control",
+      "When the creature dies, Pitiless Plunderer and Korvold's second ability trigger.",
+      "Resolve the Pitiless Plunderer trigger, creating a Treasure token.",
+      "Holding priority, activate the Treasure by tapping and sacrificing it, adding {1}.",
+      "Resolve the Korvold trigger, putting a +1/+1 counter on it and draw a card.",
+      "Animation Module triggers, causing you to pay {1} to create a 1/1 Servo artifact creature token.",
+      "Resolve the Viscera Seer ability.",
+      "Repeat."
+    ]
+  ],
+  "1330-1640-4083": [
+    [
+      "Repercussion on the battlefield",
+      "Truefire Captain on the battlefield",
+      "Pariah's Shield on the battlefield (attached to Truefire Captain)",
+      "You have a way to deal damage to Truefire Captain.",
+      "Truefire Captain is indestructible."
+    ],
+    "",
+    [
+      "Deal damage to Truefire Captain.",
+      "Truefire Captain and Repercussion trigger.",
+      "Resolve the Truefire Captain trigger, dealing damage to an applicable target.",
+      "Resolve the Repercussion trigger, dealing damage to Truefire Captain instead of you due to Pariah's Shield.",
+      "Repeat from step 2."
+    ]
+  ],
+  "1025-2529": [
+    ["Vedalken Mastermind on the battlefield", "Stasis on the battlefield"],
+    "{1}{U}{U} each turn",
+    [
+      "On the end step before your turn, activate Vedalken Mastermind by paying {U} and tapping it, returning Stasis from the battlefield to your hand.",
+      "During either of your main phases, cast Stasis by paying {1}{U}.",
+      "While Stasis is on the battlefield, your opponent will skip their untap steps."
+    ]
+  ],
+  "3693-4613-7289": [
+    [
+      "Agatha's Soul Cauldron on the battlefield",
+      "Leonardo, Cutting Edge on the battlefield",
+      "Walking Ballista in exile (exiled by Agatha's Soul Cauldron)",
+      "Leonardo has a +1/+1 counter on it.",
+      "You have a way to give Leonardo lifelink."
+    ],
+    "",
+    [
+      "Grant Leonardo lifelink using any method.",
+      "Activate Leonardo using Walking Ballista's ability by removing a +1/+1 counter from it, dealing 1 damage to any target and causing you to gain 1 life due to its lifelink.",
+      "Leonardo triggers, putting at least one +1/+1 counter on it.",
+      "Repeat from step 2."
+    ]
+  ],
+  "2719-7073": [
+    [
+      "Pramikon, Sky Rampart on the battlefield",
+      "Sakashima of a Thousand Faces on the battlefield (as a copy of Pramikon)",
+      "Pramikon and Sakashima of a Thousand Faces are naming different directions.",
+      "You have at least two opponents."
+    ],
+    "",
+    [
+      "Because Sakashima of a Thousand Faces and Pramikon disagree on the direction in which players can attack, players are unable to attack at all so long as there are three or more players."
+    ]
+  ],
+  "215-3464-7203": [
+    [
+      "Temur Sabertooth on the battlefield",
+      "Hyrax Tower Scout on the battlefield",
+      "Brigid, Clachan's Heart // Brigid, Doun's Mind on the battlefield (without summoning sickness)",
+      "You control at least two other creatures"
+    ],
+    "",
+    [
+      "Activate Brigid by tapping it, adding at least {G}{G}{G}{G}{G}.",
+      "Activate Temur Sabertooth by paying {1}{G}, returning Hyrax Tower Scout from the battlefield to your hand.",
+      "Cast Hyrax Tower Scout by paying {2}{G}.",
+      "When Hyrax Tower Scout enters the battlefield, it triggers, untapping Brigid",
+      "Repeat."
+    ]
+  ],
+  "4050-4881-5011": [
+    [
+      "Cavalier of Night on the battlefield",
+      "Activated Sleeper in your graveyard",
+      "Phyrexian Altar on the battlefield"
+    ],
+    "",
+    [
+      "Activate Phyrexian Altar by sacrificing Cavalier of Night, adding one mana of any color.",
+      "When Cavalier of Night dies, it triggers, returning Activated Sleeper from your graveyard to the battlefield as a copy of Cavalier of Night.",
+      "When Activated Sleeper enters the battlefield, it triggers; choose not to sacrifice a creature.",
+      "Activate Phyrexian Altar by sacrificing Activated Sleeper, adding one mana of any color.",
+      "When Activated Sleeper dies, it triggers, returning Activated Sleeper from your graveyard to the battlefield as a copy of Cavalier of Night.",
+      "Repeat from step 3."
+    ]
+  ],
+  "277-774-3147": [
+    [
+      "Patron of the Moon on the battlefield",
+      "Azorius Chancery in your hand",
+      "Tiller Engine on the battlefield"
+    ],
+    "{1}",
+    [
+      "Pay {1} to activate Patron of the Moon, putting Azorius Chancery from your hand onto the battlefield.",
+      "When Azorius Chancery enters, it and Tiller Engine each trigger.",
+      "Resolve Tiller Engine's ability, untapping Azorius Chancery.",
+      "Activate Azorius Chancery by tapping it, adding two mana.",
+      "Resolve Azorius Chancery's triggered ability, returning it from the battlefield to your hand.",
+      "Repeat."
+    ]
+  ],
+  "1734-1938-3086": [
+    [
+      "Fiend Hunter in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Glorious Protector in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Lagrella, the Magpie in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Lagrella must be exiled by Glorious Protector, and Fiend Hunter must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)"
+    ],
+    "{0} plus the mana cost of the creature in your hand",
+    [
+      "Cast Fiend Hunter for its mana cost.",
+      "When Fiend Hunter enters, it exiles Glorious Protector until Fiend Hunter leaves the battlefield. Resolve any additional effects of Fiend Hunter's ETB.",
+      "When Glorious Protector leaves the battlefield, Lagrella is returned from exile to the battlefield.",
+      "When Lagrella enters, it exiles Fiend Hunter until Lagrella leaves the battlefield. Resolve any additional effects of Lagrella's ETB.",
+      "When Fiend Hunter leaves the battlefield, Glorious Protector is returned from exile to the battlefield.",
+      "When Glorious Protector enters, it exiles Lagrella until Glorious Protector leaves the battlefield. Resolve any additional effects of Glorious Protector's ETB.",
+      "When Lagrella leaves the battlefield, Fiend Hunter is returned from exile to the battlefield.",
+      "Repeat from step 2."
+    ]
+  ],
+  "2050-3445-4222": [
+    [
+      "Arbor Elf on the battlefield",
+      "Freed from the Real on the battlefield",
+      "Glittering Frost on the battlefield",
+      "Freed from the Real attached to Arbor Elf.",
+      "Glittering Frost attached to a Forest you control."
+    ],
+    "",
+    [
+      "Activate Arbor Elf by tapping it, untapping the enchanted forest.",
+      "Activate the Forest by tapping it, adding {U}{G}.",
+      "Activate Freed from the Real by paying {U}, untapping Arbor Elf.",
+      "Repeat."
+    ]
+  ],
+  "1303-1769-2292": [
+    ["Necroduality on the battlefield", "Rot Hulk in your hand", "Viscera Seer on the battlefield"],
+    "{5}{B}{B}",
+    [
+      "Cast Rot Hulk by paying {5}{B}{B}.",
+      "When Rot Hulk enters, it and Necroduality trigger.",
+      "Holding priority, activate Viscera Seer by sacrificing Rot Hulk.",
+      "Resolve the Rot Hulk trigger, failing to return anything to the battlefield.",
+      "Resolve the Necroduality trigger, creating a token copy of Rot Hulk.",
+      "When the token Rot Hulk enters, it triggers, returning Rot Hulk from your graveyard to the battlefield.",
+      "Repeat from step 2."
+    ]
+  ],
+  "228-3558-3701-4763": [
+    [
+      "Koll, the Forgemaster on the battlefield",
+      "Skullclamp on the battlefield",
+      "Auriok Steelshaper on the battlefield",
+      "Crookshank Kobolds on the battlefield"
+    ],
+    "",
+    [
+      "Equip Skullclamp to Crookshank Kobolds for {0}.",
+      "Crookshank Kobolds dies.",
+      "Skullclamp triggers, drawing you 2 cards.",
+      "Koll triggers, returning Crookshank Kobolds to your hand.",
+      "Cast Crookshank Kobolds.",
+      "Repeat."
+    ]
+  ],
+  "2003-3094-3609": [
+    [
+      "Magistrate's Scepter on the battlefield",
+      "Contagion Engine on the battlefield",
+      "Lithoform Engine on the battlefield",
+      "Magistate's Scepter has at least one charge counter on it."
+    ],
+    "{6} each turn",
+    [
+      "Activate Contagion Engine by paying {4} and tapping it.",
+      "Holding priority, activate Lithoform Engine's first ability by paying {2} and tapping it, copying Contagion Engine's ability.",
+      "Resolve both Contagion Engine abilities, putting four charge counters on Magistrate's Scepter.",
+      "Activate Magistrate's Scepter's second ability by tapping it and removing three charge counters from it, causing you to take an extra turn after this one.",
+      "Repeat each turn."
+    ]
+  ],
+  "2510-2701-7182-7252": [
+    [
+      "Ashling, the Limitless on the battlefield",
+      "Dark Ritual in your hand",
+      "Grave Sifter in your hand",
+      "Semblance Anvil on the battlefield",
+      "There is a creature card exiled with Semblance Anvil."
+    ],
+    "{B}",
+    [
+      "Cast Dark Ritual by paying {B}, adding {B}{B}{B}",
+      "Cast Grave Sifter for its evoke cost by paying {2} due to Semblance Anvil",
+      "When Grave Sifter enters, its first ability and evoke abilities trigger.",
+      "Resolve the first trigger, optionally returning a card from your graveyard to your hand.",
+      "Resolve the second trigger, sacrificing Grave Sifter.",
+      "When Grave Sifter dies, Ashling triggers, creating a token copy of Grave Sifter with haste.",
+      "When the Grave Sifter token enters, it triggers, returning Grave Sifter from your graveyard to your hand.",
+      "Repeat."
+    ]
+  ],
+  "307-1655-3542": [
+    [
+      "Thousand-Faced Shadow in your hand",
+      "Palinchron on the battlefield",
+      "Ninja of the Deep Hours on the battlefield",
+      "Ninja of the Deep Hours and Palinchron do not have summoning sickness.",
+      "An opponent cannot block Ninja of the Deep Hours or Palinchron.",
+      "You control up to seven lands that can tap to produce at least {3}{U}{U}{U}."
+    ],
+    "",
+    [
+      "Declare Palinchron and Ninja of the Deep Hours as attackers.",
+      "When they aren't blocked, activate up to seven lands you control by tapping them, adding at least {3}{U}{U}{U}.",
+      "Activate Thousand-Faced Shadow's ninjutsu ability by paying {2}{U}{U} and returning Ninja of the Deep Hours from the battlefield to your hand, putting Thousand-Faced Shadow onto the battlefield from your hand tapped and attacking.",
+      "When Thousand-Faced Shadow enters the battlefield, it triggers, creating a token copy of Palinchron that is tapped and attacking.",
+      "When the Palinchron token enters the battlefield, it triggers, untapping up to seven lands.",
+      "Activate Ninja of the Deep Hours's ninjutsu ability by paying {1}{U} and returning Thousand-Faced Shadow from the battlefield to your hand, putting Ninja of the Deep Hours onto the battlefield from your hand tapped and attacking.",
+      "Repeat from step 2.",
+      "Deal combat damage using the Palinchron tokens, dealing infinite combat damage to the defending opponent.",
+      "If you control up to seven lands that can tap to produce at least {4}{U}{U}{U}, this combo nets infinite mana."
+    ]
+  ],
+  "2062-4776": [
+    ["Sprouting Phytohydra in your hand", "Marauding Raptor on the battlefield"],
+    "{4}{G}",
+    [
+      "Cast Sprouting Phytohydra by paying {4}{G}.",
+      "When Sprouting Phytohydra enters the battlefield, Marauding Raptor triggers, dealing 2 damage to Sprouting Phytohydra.",
+      "Sprouting Phytohydra dies as a state-based action due to having zero or less toughness.",
+      "Sprouting Phytohydra triggers, creating a token copy of itself.",
+      "Repeat from step 2."
+    ]
+  ],
+  "3055-3118": [
+    [
+      "Bearer of the Heavens on the battlefield",
+      "Gift of Immortality on the battlefield",
+      "Gift of Immortality attached to Bearer of the Heavens.",
+      "You have a way to cause Bearer of the Heavens to die."
+    ],
+    "",
+    [
+      "Cause Bearer of the Heavens to die.",
+      "Bearer of the Heavens dies, triggering itself and Gift of Immortality.",
+      "Resolve Gift of Immortality's ability, returning Bearer of the Heavens from your graveyard to the battlefield and creating a delayed trigger.",
+      "Resolve the Bearer of the Heavens ability, creating another delayed trigger.",
+      "At the beginning of the next end step, both delayed triggered abilities go on the stack.",
+      "Resolve Gift of Immortality's, returning it from your graveyard to the battlefield attached to Bearer of the Heavens.",
+      "Resolve the Bearer of the Heavens ability, destroying all permanents.",
+      "Repeat from step 2."
+    ]
+  ],
+  "2034-2249-4186": [
+    [
+      "Scurry Oak on the battlefield",
+      "Death's Presence on the battlefield",
+      "Ashnod's Altar on the battlefield",
+      "You control at least one additional creature."
+    ],
+    "",
+    [
+      "Activate Ashnod's Altar by sacrificing any other creature, adding {C}{C}.",
+      "Death's Presece triggers, putting a number of +1/+1 counters on Scurry Oak equal to the sacrificed creature's power.",
+      "Scurry Oak triggers, creating a 1/1 Squirrel creature token.",
+      "Repeat."
+    ]
+  ],
+  "372-2493-3556": [
+    [
+      "Abdel Adrian, Gorion's Ward on the battlefield",
+      "Flicker in your hand",
+      "Archaeomancer in exile",
+      "You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Flicker exiled by Abdel Adrian.",
+      "Archaeomancer exiled by Abdel Adrian.",
+      "You have enough mana to cast Flicker."
+    ],
+    "",
+    [
+      "Cast Flicker by paying its mana cost, blinking Abdel Adrian.",
+      "Abdel Adrian leaves the battlefield, returning Archaeomancer and all other cards that were exiled with it to the battlefield.",
+      "Abdel Adrian and Archaeomancer trigger.",
+      "Resolve the Archaeomancer trigger, returning Flicker from your graveyard to your hand.",
+      "Holding priority, activate any number of nonland permanents you control by tapping them, adding at least enough mana to cast Flicker.",
+      "Resolve the Abdel Adrian trigger, exiling Archaeomancer and the mana-producing permanents until Abdel Adrian leaves the battlefield, and creating a 1/1 Soldier creature token for each permanent exiled this way.",
+      "Repeat."
+    ]
+  ],
+  "366-406-1339": [
+    [
+      "The Locust God on the battlefield",
+      "Purphoros, God of the Forge on the battlefield",
+      "Tandem Lookout on the battlefield",
+      "Tandem Lookout paired with Purphoros.",
+      "You have a way to draw a card."
+    ],
+    "",
+    [
+      "Draw a card.",
+      "The Locust God triggers, creating a 1/1 Insect creature token with flying and haste.",
+      "The Insect enters the battlefield, triggering Purphoros, dealing 2 damage to each opponent.",
+      "Purphoros triggers, causing you to draw a card.",
+      "Repeat from step 2."
+    ]
+  ],
+  "6823-6824-7690": [
+    [
+      "Invisible Woman, Sue Storm on the battlefield",
+      "Spider-Man, Peter Parker on the battlefield",
+      "Aunt May on the battlefield",
+      "You have a way to gain life."
+    ],
+    "",
+    [
+      "Gain life.",
+      "Spider-Man triggers, putting a +1/+1 counter on it.",
+      "Invisible Woman triggers, creating a 0/4 Wall creature token.",
+      "When the Wall enters, Aunt May triggers, causing you to gain life.",
+      "Repeat from step 2."
+    ]
+  ],
+  "276-2560-3059": [
+    [
+      "Malignus on the battlefield",
+      "Chandra's Ignition in your hand",
+      "Angrath's Marauders on the battlefield"
+    ],
+    "{3}{R}{R}",
+    [
+      "Cast Chandra's Ignition by paying {3}{R}{R}, causing Malignus to deal damage equal to twice its power to each other creature and each opponent.",
+      "Each opponent loses the game due to having zero or less life."
+    ]
+  ],
+  "573-774-5478": [
+    [
+      "Patron of the Moon on the battlefield",
+      "Gruul Turf in your hand",
+      "Spelunking on the battlefield"
+    ],
+    "{1}",
+    [
+      "Pay {1} to activate Patron of the Moon, putting Gruul Turf from your hand onto the battlefield untapped due to Spelunking.",
+      "When Gruul Turf enters, it triggers.",
+      "Activate Gruul Turf by tapping it, adding two mana.",
+      "Resolve Gruul Turf's triggered ability, returning it from the battlefield to your hand.",
+      "Repeat."
+    ]
+  ],
+  "2034-2366-5003-5702": [
+    [
+      "Nim Deathmantle on the battlefield",
+      "Ashnod's Altar on the battlefield",
+      "Dryad Arbor on the battlefield",
+      "Springheart Nantuko on the battlefield"
+    ],
+    "{2}",
+    [
+      "Activate Ashnod's Altar by sacrificing Dryad Arbor, adding {C}{C}.",
+      "When Dryad Arbor dies, Nim Deathmantle triggers, causing you to pay {4} to return Dryad Arbor from your graveyard to the battlefield, and attaching Nim Deathmantle to it.",
+      "When Dryad Arbor enters the battlefield, Springheart Nantuko triggers, choosing not to pay and creating a 1/1 Insect creature token.",
+      "Activate Ashnod's Altar by sacrificing the creature token, adding {C}{C}.",
+      "Repeat."
+    ]
+  ],
+  "4871-5544-6011-6798": [
+    [
+      "Forsaken Miner on the battlefield",
+      "Pitiless Plunderer on the battlefield",
+      "Scavenger's Talent on the battlefield",
+      "Umbral Collar Zealot on the battlefield",
+      "Scavenger's Talent is at least level 2."
+    ],
+    "{B}",
+    [
+      "Activate Umbral Collar Zealot by sacrificing Forsaken Miner.",
+      "When Forsaken Miner dies, Scavenger's Talent's second ability triggers, targeting an opponent, and Pitiless Plunderer triggers.",
+      "When you commit that crime, Forsaken Miner triggers, causing you to pay {B} to return it from your graveyard to the battlefield.",
+      "Resolve the Scavenger's Talent trigger, causing an opponent to mill two cards.",
+      "Resolve the Pitiless Plunderer trigger, creating a Treasure token.",
+      "Resolve the Umbral Collar Zealot ability",
+      "Activate the Treasure by tapping and sacrificing it, adding {B}.",
+      "Repeat."
+    ]
+  ],
+  "372-4050-5003": [
+    [
+      "Abdel Adrian, Gorion's Ward on the battlefield",
+      "Nim Deathmantle on the battlefield",
+      "Phyrexian Altar on the battlefield",
+      "You control at least four other nonland permanents."
+    ],
+    "{3}",
+    [
+      "Activate Phyrexian Altar by sacrificing Abdel Adrian, adding {1}.",
+      "Abdel Adrian leaves the battlefield, causing all cards exiled with it to return to the battlefield under their owner's control.",
+      "Nim Deathmantle triggers, causing you to pay {4} to return Abdel Adrian from your graveyard to the battlefield, and attach Nim Deathmantle to it.",
+      "Abdel Adrian enters the battlefield, exiling four other nonland permanents you control until Abdel Adrian leaves the battlefield, and creating four 1/1 Soldier creature tokens.",
+      "Activate Phyrexian Altar three times by sacrificing three Soldiers, adding {3}.",
+      "Repeat."
+    ]
+  ],
+  "2604-4955-7070": [
+    [
+      "Monk Gyatso on the battlefield",
+      "Ugin, the Ineffable on the battlefield",
+      "Grafted Wargear on the battlefield",
+      "You control a nontoken colorless creature."
+    ],
+    "",
+    [
+      "Activate Grafted Wargear's equip ability by paying {0}, targeting the colorless creature.",
+      "Monk Gyatso triggers, airbending the creature.",
+      "Grafted Wargear's ability fizzles due to no longer having a legal target.",
+      "Cast the creature from exile by paying {0} due to Ugin.",
+      "Repeat."
+    ]
+  ],
+  "856-1201-4853-5776": [
+    [
+      "Cauldron Familiar on the battlefield",
+      "Witch's Oven on the battlefield",
+      "Dross Scorpion on the battlefield",
+      "Ygra, Eater of All on the battlefield",
+      "You control at least one additional Food."
+    ],
+    "",
+    [
+      "Activate Witch's Oven by tapping it and sacrificing Cauldron Familiar.",
+      "When Cauldron Familiar dies, Dross Scorpion triggers, untapping Witch's Oven.",
+      "Resolve the Witch's Oven ability, creating a Food token.",
+      "Activate Cauldron Familiar by sacrificing a tapped Food, returning Cauldron Familiar from your graveyard to the battlefield.",
+      "When Cauldron Familiar enters, it triggers, causing each opponent to lose 1 life and you to gain 1 life.",
+      "Repeat."
+    ]
+  ],
+  "4050-4089-5011": [
+    [
+      "Cavalier of Night on the battlefield",
+      "Glasspool Mimic // Glasspool Shore on the battlefield (as a copy of Cavalier of Night)",
+      "Phyrexian Altar on the battlefield"
+    ],
+    "",
+    [
+      "Activate Phyrexian Altar by sacrificing Glasspool Mimic, adding one mana of any color.",
+      "When Glasspool Mimic dies, its last ability from Cavalier of Night triggers, returning itself from your graveyard to the battlefield as a copy of Cavalier of Night.",
+      "When Glasspool Mimic enters the battlefield, its first triggered ability from Cavalier of Night triggers; choose not to sacrifice a creature.",
+      "Repeat."
+    ]
+  ],
+  "628-3108-5147": [
+    [
+      "Mikaeus, the Unhallowed on the battlefield",
+      "Goblin Bombardment on the battlefield",
+      "Grim Poppet on the battlefield (without a +1/+1 counter on it)"
+    ],
+    "",
+    [
+      "Activate Goblin Bombardment by sacrificing Grim Poppet.",
+      "When Grim Poppet dies, its undying ability triggers, returning it from your graveyard to the battlefield without a +1/+1 counter on it due to its replacement effect.",
+      "Resolve the Goblin Bombardment ability",
+      "Repeat."
+    ]
+  ],
+  "2050-3525-3620": [
+    [
+      "Arbor Elf on the battlefield",
+      "Pemmin's Aura on the battlefield",
+      "Gift of Paradise on the battlefield",
+      "Pemmin's Aura attached to Arbor Elf.",
+      "Gift of Paradise attached to a Forest you control."
+    ],
+    "",
+    [
+      "Activate Arbor Elf by tapping it, untapping the enchanted forest.",
+      "Activate the ability granted to the Forest by Gift of Paradise, adding {U}{U}.",
+      "Activate Pemmin's Aura by paying {U}, untapping Arbor Elf.",
+      "Repeat.",
+      "Once you have infinite blue mana, you may tap the Forest for other colors instead of blue, adding infinite colored mana."
+    ]
+  ],
+  "1651-1737-4365": [
+    [
+      "Mondrak, Glory Dominus on the battlefield",
+      "Clock of Omens on the battlefield",
+      "Prototype Portal on the battlefield",
+      "Any artifact with mana value 0 exiled by Prototype Portal."
+    ],
+    "",
+    [
+      "Activate Prototype Portal by paying {0} and tapping it, creating two token copies of the imprinted artifact.",
+      "Activate Clock of Omens by tapping the two artifact tokens, untapping Prototype Portal.",
+      "Repeat."
+    ]
+  ],
+  "305-1247-5963": [
+    [
+      "Marvin, Murderous Mimic on the battlefield",
+      "Pili-Pala on the battlefield",
+      "Llanowar Tribe on the battlefield",
+      "Marvin does not have summoning sickness."
+    ],
+    "",
+    [
+      "Activate Marvin using Llanowar Tribe's ability by tapping it, adding {G}{G}{G}.",
+      "Activate Marvin using Pili-Pala's ability by paying {2} and untapping it, adding one mana of any color.",
+      "Repeat."
+    ]
+  ],
+  "305-3457-4235": [
+    [
+      "Rings of Brighthearth on the battlefield",
+      "Seeker of Skybreak on the battlefield",
+      "Llanowar Tribe on the battlefield",
+      "Llanowar Tribe and Seeker of Skybreak do not have summoning sickness."
+    ],
+    "",
+    [
+      "Activate Llanowar Tribe by tapping it, adding {G}{G}{G}.",
+      "Activate Seeker of Skybreak by tapping it.",
+      "Rings of Brighthearth triggers, allowing you to pay {2} to copy Seeker of Skybreak's ability and choose a new target for the copy.",
+      "Resolve both copies of Seeker of Skybreak's ability, untapping Seeker of Skybreak and Llanowar Tribe.",
+      "Repeat.",
+      "Once you have infinite mana, you may untap any creature instead of Llanowar Tribe in step 4."
+    ]
+  ],
+  "804-1621": [
+    [
+      "Sakashima the Impostor in your hand",
+      "Wispweaver Angel on the battlefield",
+      "You have enough mana to cast Sakashima the Impostor."
+    ],
+    "",
+    [
+      "Cast Sakashima the Impostor by paying its mana cost, choosing to have it enter the battlefield as a copy of Wispweaver Angel",
+      "When Sakashima the Impostor enters the battlefield, it triggers, blinking Wispweaver Angel.",
+      "When Wispweaver Angel enters the battlefield, it triggers, blinking Sakashima the Impostor. Choose to have Sakashima the Impostor enter the battlefield as a copy of Wispweaver Angel.",
+      "Repeat from step 2."
+    ]
+  ],
+  "851-5525-5702": [
+    [
+      "Springheart Nantuko in your hand",
+      "Llanowar Loamspeaker on the battlefield (without summoning sickness)",
+      "Adrix and Nev, Twincasters on the battlefield",
+      "You control a Forest that enters the battlefield untapped."
+    ],
+    "{2}{G}{G}",
+    [
+      "Animate a Forest that enters untapped using Llanowar Loamspeaker",
+      "Cast Springheart Nantuko for its bestow cost by paying {1}{G}, attaching it to the animated Forest.",
+      "Play a land. When the land enters, Springheart Nantuko triggers, causing you to pay {1}{G} to create two token copies of the Forest that enters untapped.",
+      "When the Forest tokens enter, Springheart Nantuko triggers twice.",
+      "Holding priority, activate the Forest tokens by tapping them, adding {G}{G}.",
+      "Resolve the first Springheart Nantuko trigger, choosing not to pay and creating two 1/1 Insect creature tokens.",
+      "Resolve the second Springheart Nantuko trigger, causing you to pay {1}{G} to create two token copies of the Forest that enters untapped.",
+      "Repeat from step 4."
+    ]
+  ],
+  "2730-3967-4871-5006": [
+    [
+      "Lurrus of the Dream-Den on the battlefield",
+      "Kaya's Ghostform on the battlefield",
+      "Pitiless Plunderer on the battlefield",
+      "Yahenni, Undying Partisan on the battlefield",
+      "Kaya's Ghostform attached to Lurrus of the Dream-Den."
+    ],
+    "",
+    [
+      "Activate Yahenni by sacrificing Lurrus of the Dream-Den.",
+      "When Lurrus of the Dream-Den dies, Kaya's Ghostform and Pitiless Plunderer trigger.",
+      "Resolve the Kaya's Ghostform trigger, returning Lurrus of the Dream-Den from your graveyard to the battlefield.",
+      "Resolve the Pitiless Plunderer trigger, creating a Treasure token.",
+      "Resolve the Yahenni ability, giving it indestructible until end of turn.",
+      "Activate the Treasure by tapping and sacrificing it, adding {B}.",
+      "Cast Kaya's Ghostform from your graveyard by paying {B}, attaching it to Lurrus of the Dream-Den.",
+      "Repeat."
+    ]
+  ],
+  "2034-5004-7282": [
+    [
+      "Chrome Dome on the battlefield",
+      "Cathodion on the battlefield",
+      "Ashnod's Altar on the battlefield"
+    ],
+    "{5}",
+    [
+      "Activate Chrome Dome by paying {5}, creating a token copy of Cathodion with haste.",
+      "Activate Ashnod's Altar by sacrificing the Cathodion token, adding {C}{C}.",
+      "When the Cathodion token dies, it triggers, adding {C}{C}{C}.",
+      "Repeat."
+    ]
+  ],
+  "373-877-6844": [
+    [
+      "Spider-Man 2099, Miguel O'Hara in your hand",
+      "Morophon, the Boundless on the battlefield (with \"Spider\", \"Human\" or \"Hero\" chosen)",
+      "Fist of Suns on the battlefield"
+    ],
+    "",
+    [
+      "Cast Spider-Man 2099 by paying {0}.",
+      "When Spider-Man 2099 enters, it triggers, returning itself from the battlefield to your hand.",
+      "Repeat."
+    ]
+  ],
+  "1493-4944": [
+    ["Crackdown Construct on the battlefield", "Urza's Avenger on the battlefield"],
+    "",
+    [
+      "Activate Urza's Avenger's ability.",
+      "Hold priority and repeat this an arbitrarily large number of times.",
+      "Resolve the Crackdown Construct triggers, making Crackdown Construct arbitrarily large."
+    ]
+  ]
+}

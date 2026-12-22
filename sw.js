@@ -52,7 +52,8 @@ self.addEventListener("fetch", (event) => {
       (async () => {
         const cache = await caches.open(PICTURES);
         const hit = await cache.match(req);
-        if (hit) return hit;
+        // A picture saved for an <img> can't be read by the effects layer: fetch that one again.
+        if (hit && !(req.mode === "cors" && hit.type === "opaque")) return hit;
         const fresh = await fetch(req);
         if (fresh.ok || fresh.type === "opaque") {
           cache.put(req, fresh.clone()).then(() => trim(cache));

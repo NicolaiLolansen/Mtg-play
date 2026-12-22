@@ -1,0 +1,1379 @@
+{
+  "2034-2850--71": [
+    [
+      "Ivy Lane Denizen on the battlefield",
+      "Ashnod's Altar on the battlefield",
+      "Green Persist Creature on the battlefield"
+    ],
+    "",
+    [
+      "Activate Ashnod's Altar by sacrificing the creature with persist, adding {2}.",
+      "The persist ability triggers, returning that creature to the battlefield with a -1/-1 counter.",
+      "Ivy Lane Denizen triggers, putting a +1/+1 counter on the persist creature.",
+      "Repeat."
+    ]
+  ],
+  "140-2358-3245": [
+    [
+      "Rowan, Scion of War on the battlefield (without summoning sickness)",
+      "Exsanguinate in your hand",
+      "Blood Celebrant on the battlefield"
+    ],
+    "{B}{B}",
+    [
+      "Activate Blood Celebrant by paying {B} and 1 life, adding {B}",
+      "Repeat step 1 as desired.",
+      "Activate Rowan by tapping it, reducing the cost of all black and/or red spells you cast this turn.",
+      "Cast Exsanguinate, choosing for X to equal the amount of life you've lost this turn, but paying a total of {B}{B} due to Rowan.",
+      "Resolve Exsanguinate, causing each opponent to lose X life, and you to gain life equal to the life lost this way."
+    ]
+  ],
+  "1873-3587--86": [
+    [
+      "Fiendlash on the battlefield",
+      "Boros Reckoner on the battlefield",
+      "Card That Gives Indestructible in your hand or on the battlefield",
+      "Fiendlash is attached to Boros Reckoner.",
+      "You have a way to deal damage to Boros Reckoner."
+    ],
+    "",
+    [
+      "Using the templated effect, grant Boros Reckoner indestructible.",
+      "Deal damage to Boros Reckoner.",
+      "Fiendlash and Boros Reckoner trigger.",
+      "Resolve the Fiendlash trigger, dealing damage to any player or planeswalker.",
+      "Resolve the Boros Reckoner trigger, dealing at least 1 damage to itself.",
+      "Repeat from step 3."
+    ]
+  ],
+  "280-1479-5702": [
+    [
+      "Kodama of the East Tree on the battlefield",
+      "Golgari Rot Farm in your hand",
+      "Springheart Nantuko on the battlefield",
+      "You are able to play a land this turn."
+    ],
+    "",
+    [
+      "Play Golgari Rot Farm.",
+      "When Golgari Rot Farm enters the battlefield, it, Springheart Nantuko, and Kodama of the East Tree trigger.",
+      "Resolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.",
+      "Resolve the Golgari Rot Farm trigger, returning it from the battlefield to your hand.",
+      "Resolve the Springheart Nantuko trigger, creating a token.",
+      "When the token enters the battlefield, Kodama triggers, putting Golgari Rot Farm from your hand onto the battlefield.",
+      "When Golgari Rot Farm enters the battlefield, it and Springheart Nantuko trigger.",
+      "Repeat from step 4."
+    ]
+  ],
+  "513-527-2079": [
+    [
+      "Hullbreaker Horror on the battlefield",
+      "Selvala, Heart of the Wilds on the battlefield",
+      "Temur Ascendancy on the battlefield",
+      "You have a creature card in hand that can be cast using only colored mana.",
+      "Selvala can tap to produce at least {1}{G}{G}{G} plus enough mana to cast the other creature card."
+    ],
+    "{G}",
+    [
+      "Activate Selvala by paying {G} and tapping it, adding at least {1}{G}{G}{G} plus enough mana to cast a creature card from your hand.",
+      "Cast a creature card by paying its mana cost.",
+      "Hullbreaker Horror triggers, returning Selvala from the battlefield to your hand.",
+      "Cast Selvala by paying {1}{G}{G}.",
+      "Hullbreaker Horror triggers, returning the creature cast in step 2 from the battlefield to your hand.",
+      "Repeat."
+    ]
+  ],
+  "3525-7008": [
+    [
+      "Badgermole Cub in your hand",
+      "Pemmin's Aura in your hand",
+      "You control an untapped land that can tap to produce at least {U}."
+    ],
+    "{2}{G}{U}{U}",
+    [
+      "Cast Badgermole Cub by paying {1}{G}, When it enters, its first ability triggers, earthbending a land that can produce at least {U}.",
+      "Cast Pemmin's Aura by paying its mana cost, attaching it to the earthbent land.",
+      "Activate the land by tapping it, adding at least {U}.",
+      "Badgermole Cub's second ability triggers, adding {G}.",
+      "Activate Pemmin's Aura by paying {U}, untapping the land.",
+      "Repeat from step 3."
+    ]
+  ],
+  "1479-2692-3147": [
+    [
+      "Kodama of the East Tree on the battlefield",
+      "Azorius Chancery in your hand",
+      "Felidar Retreat on the battlefield",
+      "You are able to play a land this turn."
+    ],
+    "",
+    [
+      "Play Azorius Chancery.",
+      "When Azorius Chancery enters the battlefield, it, Felidar Retreat, and Kodama of the East Tree trigger.",
+      "Resolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.",
+      "Resolve the Azorius Chancery trigger, returning it from the battlefield to your hand.",
+      "Resolve the Felidar Retreat trigger, creating a token.",
+      "When the token enters the battlefield, Kodama triggers, putting Azorius Chancery from your hand onto the battlefield.",
+      "When Azorius Chancery enters the battlefield, it and Felidar Retreat trigger.",
+      "Repeat from step 4."
+    ]
+  ],
+  "1218-6714": [
+    [
+      "Super State on the battlefield",
+      "Tainted Strike in your hand",
+      "An opponent cannot block the creature that has Super State attached."
+    ],
+    "{B}",
+    [
+      "Cast Tainted Strike by paying {B}, giving the creature that has Super State attached +1/+0 and infect until end of turn.",
+      "Deal combat damage using the creature that has Super State attached, causing the opponent it was attacking to get at least ten poison counters. The opponent loses the game as a state-based action due to having ten or more poison counters.",
+      "Super State triggers, causing the creature to cause each opponent to get at least ten poison counters. The opponents lose the game as a state-based action due to having ten or more poison counters."
+    ]
+  ],
+  "1385-2034-2308": [
+    [
+      "Trudge Garden on the battlefield",
+      "Ashnod's Altar on the battlefield",
+      "Zulaport Cutthroat on the battlefield",
+      "You have a way to gain life."
+    ],
+    "{2}",
+    [
+      "Gain any amount of life.",
+      "Trudge Garden triggers, causing you to pay {2} to create a 4/4 Fungus Beast creature token.",
+      "Activate Ashnod's Altar by sacrificing the Fungus Beast, adding {C}{C}.",
+      "When the Fungus Beast dies, Zulaport Cutthroat triggers, causing you to gain 1 life and each opponent to lose 1 life.",
+      "Repeat from step 2."
+    ]
+  ],
+  "876-3168-7070": [
+    [
+      "Monk Gyatso on the battlefield",
+      "Urza's Incubator on the battlefield",
+      "Lightning Greaves on the battlefield",
+      "You control another nontoken creature.",
+      "Urza's Incubator is naming one of the additional nontoken creature's types."
+    ],
+    "",
+    [
+      "Activate Lightning Greaves's equip ability by paying {0}, targeting another nontoken creature you control.",
+      "Monk Gyatso triggers, airbending the targeted creature.",
+      "The Lightning Greaves ability fizzles due to no longer having a legal target.",
+      "Cast the creature from exile by paying {0} due to Urza's Incubator.",
+      "Repeat."
+    ]
+  ],
+  "1368-2172-3101": [
+    [
+      "Underworld Breach on the battlefield",
+      "Burning Inquiry in your graveyard",
+      "Runaway Steam-Kin on the battlefield",
+      "You have at least three other cards in your graveyard."
+    ],
+    "{R}{R}{R} minus {R} for each +1/+1 counter on Runaway Steam-Kin",
+    [
+      "If Runaway Steam-Kin has three or more +1/+1 counters on it, activate Runaway Steam-Kin by removing three +1/+1 counters from it, adding {R}{R}{R}.",
+      "Cast Burning Inquiry for its escape cost by paying {R} and exiling three cards from your graveyard.",
+      "Runaway Steam-Kin triggers, putting a +1/+1 counter on it.",
+      "Resolve Burning Inquiry, causing each player to draw three cards and discard three cards at random.",
+      "Repeat"
+    ]
+  ],
+  "2351-4052": [
+    [
+      "The Watcher in the Water on the battlefield",
+      "Kindred Discovery on the battlefield",
+      "You have a way to draw a card during an opponent's turn.",
+      "\"Tentacle\" chosen with Kindred Discovery."
+    ],
+    "",
+    [
+      "Draw a card during an opponent's turn.",
+      "The Watcher's first ability triggers, creating a 1/1 Tentacle creature token.",
+      "When the Tentacle enters the battlefield, Kindred Discovery triggers, causing you to draw a card.",
+      "Repeat from step 2."
+    ]
+  ],
+  "1479-2443-2841-3875": [
+    [
+      "Kodama of the East Tree on the battlefield",
+      "Ghost Town in your hand",
+      "Tireless Provisioner on the battlefield",
+      "Evolving Wilds on the battlefield",
+      "It is not your turn.",
+      "There is a land card in your library that can be fetched using Evolving Wilds."
+    ],
+    "",
+    [
+      "Fetch a land using Evolving Wilds.",
+      "When the fetched land enters, Tireless Provisioner and Kodama trigger.",
+      "Resolve the Kodama trigger, putting Ghost Town from your hand onto the battlefield.",
+      "When Ghost Town enters, Kodama and Tireless Provisioner trigger.",
+      "Holding priority, activate Ghost Town's first abiltiy by tapping it, adding {C}.",
+      "Activate Ghost Town's second ability by paying {0}, returning it from the battlefield to your hand.",
+      "Resolve the Tireless Provisioner from step 4, creating a token.",
+      "When the token enters, Kodama triggers, putting Ghost Town from your hand onto the battlefield.",
+      "When Ghost Town enters, Tireless Provisioner triggers.",
+      "Repeat from step 5."
+    ]
+  ],
+  "147-618-5940": [
+    [
+      "Kiki-Jiki, Mirror Breaker on the battlefield",
+      "Return the Favor in your hand",
+      "Dualcaster Mage in your hand",
+      "You control at least one nonlegendary creature."
+    ],
+    "{2}{R}{R}{R}{R}",
+    [
+      "Activate Kiki-Jiki by tapping it, targeting any nonlegendary creature you control.",
+      "Holding priority, cast Return the Favor by paying {1}{R}{R}, choosing its first mode, targeting Kiki-Jiki's ability.",
+      "Holding priority, cast Dualcaster Mage by paying {1}{R}{R}.",
+      "When Dualcaster Mage enters the battlefield, it triggers, copying Return the Favor, targeting Kiki-Jiki's ability.",
+      "Resolve the copy of Return the Favor, copying Kiki-Jiki's ability, targeting Dualcaster Mage.",
+      "Resolve the copy of Kiki-Jiki's ability, creating a token copy of Dualcaster Mage  with haste.",
+      "Repeat from step 4."
+    ]
+  ],
+  "618-5361--112": [
+    [
+      "Kiki-Jiki, Mirror Breaker on the battlefield",
+      "Auton Soldier on the battlefield (not copying anything)",
+      "Effects that Alter a Creature's Power/Toughness (Anthem Effects) on the battlefield",
+      "Auton Soldier is a copy of Kiki-Jiki."
+    ],
+    "",
+    [
+      "Activate Kiki-Jiki by tapping it, creating a token copy of Auton Soldier that has haste. Choose to have Auton Soldier enter as a copy of Kiki-Jiki.",
+      "Put the oldest Kiki-Jiki into the graveyard due to the legend rule.",
+      "Repeat step 1 using the Auton Soldier token instead.",
+      "Activate Auton Soldier by tapping it, creating a token copy of itself with haste that will be sacrificed at the next end step.",
+      "The Auton Soldier token enters the battlefield as a nonlegendary copy of Kiki-Jiki with an additional +1/+1 counter.",
+      "Activate the Auton Soldier token by tapping it, creating a token copy of itself with haste, exile that token at the end of turn.",
+      "Repeat from step 2."
+    ]
+  ],
+  "1308-4871-5189": [
+    [
+      "Ghave, Guru of Spores on the battlefield",
+      "Pitiless Plunderer on the battlefield",
+      "Anointed Procession on the battlefield",
+      "Ghave has at least two +1/+1 counters on it, or there is a +1/+1 counter on another creature you control."
+    ],
+    "{2}",
+    [
+      "Activate Ghave's first ability by paying {1} and removing a +1/+1 counter from a creature you control, creating two 1/1 Saproling creature tokens.",
+      "Activate Ghave's second ability by paying {1} and sacrificing a Saproling.",
+      "When the Saproling dies, Pitiless Plunderer triggers, creating two Treasure tokens.",
+      "Resolve the Ghave ability, putting a +1/+1 counter on it.",
+      "Activate both Treasures by tapping and sacrificing them, adding {2}.",
+      "Repeat."
+    ]
+  ],
+  "413-1939-1981": [
+    [
+      "Darien, King of Kjeldor on the battlefield",
+      "Blasting Station on the battlefield",
+      "Lunarch Veteran // Luminous Phantom on the battlefield",
+      "You control an additional creature.",
+      "Your life total is at least 2 if Lunarch Veteran is on the battlefield."
+    ],
+    "",
+    [
+      "Activate Blasting Station by tapping it and by sacrificing any other creature you control.",
+      "When the creature dies, Luminous Phantom triggers if it's on the battlefield, causing you to gain 1 life.",
+      "Resolve the Blasting Station ability, dealing 1 damage to yourself.",
+      "Darien triggers, causing you to create a 1/1 Soldier creature token.",
+      "When the Soldier enters, Blasting Station triggers, and Lunarch Veteran triggers if it's on the battlefield.",
+      "Resolve the Lunarch Veteran trigger, if applicable, causing you to gain 1 life.",
+      "Resolve the Blasting Station trigger, untapping it.",
+      "Repeat."
+    ]
+  ],
+  "3542-3593": [
+    [
+      "Sneak Attack on the battlefield",
+      "Palinchron in your hand",
+      "You control up to seven lands that can tap to produce at least {2}{U}{U}{R}"
+    ],
+    "",
+    [
+      "Activate up to seven lands by tapping them, adding at least {2}{U}{U}{R}.",
+      "Activate Sneak Attack by paying {R}, putting Palinchron from your hand onto the battlefield.",
+      "When Palinchron enters, it triggers, untapping up to seven lands.",
+      "Activate Palinchron by paying {2}{U}{U}, returning it from the battlefield to your hand.",
+      "Repeat."
+    ]
+  ],
+  "2781-5241": [
+    [
+      "Sakashima's Student in your hand",
+      "Felidar Guardian on the battlefield",
+      "You have enough mana to cast Sakashima's Student."
+    ],
+    "",
+    [
+      "Cast Sakashima's Student by paying its mana cost, choosing to have it enter the battlefield as a copy of Felidar Guardian",
+      "When Sakashima's Student enters the battlefield, it triggers, blinking Felidar Guardian.",
+      "When Felidar Guardian enters the battlefield, it triggers, blinking Sakashima's Student. Choose to have Sakashima's Student enter the battlefield as a copy of Felidar Guardian.",
+      "Repeat from step 2."
+    ]
+  ],
+  "2034-4871-5626-6415": [
+    [
+      "Pitiless Plunderer on the battlefield",
+      "Wriggling Grub in your graveyard",
+      "Chthonian Nightmare in your hand",
+      "Ashnod's Altar on the battlefield"
+    ],
+    "{1}{B}",
+    [
+      "Cast Chthonian Nightmare by paying {1}{B}.",
+      "When Chthonian Nightmare enters the battlefield, it triggers, causing you to get {E}{E}{E}.",
+      "Activate Chthonian Nightmare by paying {E}{E}{E}, sacrificing another creature and returning Chthonian Nightmare from the battlefield to your hand.",
+      "When the creature dies, Pitiless Plunderer triggers, creating a Treasure token.",
+      "Resolve the Chthonian Nightmare ability, returning Wriggling Grub from your graveyard to the battlefield.",
+      "Activate Ashnod's Altar by sacrificing Wriggling Grub.",
+      "When Wriggling Grub dies, it and Pitiless Plunderer trigger.",
+      "Resolve the Wriggling Grub trigger, creating two 1/1 Worm creature tokens.",
+      "Resolve the Pitiless Plunderer trigger, creating a Treasure token.",
+      "Resolve the Ashnod's Altar ability.",
+      "Activate the Treasures by tapping and sacrificing them, adding {1}{B}.",
+      "Repeat."
+    ]
+  ],
+  "292-2265-3693": [
+    [
+      "Rite of Passage on the battlefield",
+      "Hardened Scales on the battlefield",
+      "Walking Ballista on the battlefield (with three or more +1/+1 counters on it)"
+    ],
+    "",
+    [
+      "Activate Walking Ballista by removing a +1/+1 counter from it, dealing 1 damage to itself.",
+      "Rite of Passage triggers, putting two +1/+1 counters on Walking Ballista.",
+      "Repeat an arbitrarily large number of times.",
+      "Move to the next turn, removing all damage marked on Walking Ballista.",
+      "Activate Walking Ballista by removing a +1/+1 counter from it, dealing 1 damage to any target.",
+      "Repeat step 5 as desired."
+    ]
+  ],
+  "413-1818-1981": [
+    [
+      "Darien, King of Kjeldor on the battlefield",
+      "Blasting Station on the battlefield",
+      "Healer of the Pride on the battlefield",
+      "You control an additional creature.",
+      "Your life total is at least 2."
+    ],
+    "",
+    [
+      "Activate Blasting Station by tapping it and by sacrificing any other creature you control, dealing 1 damage to yourself.",
+      "Darien triggers, causing you to create a 1/1 Soldier creature token.",
+      "When the Soldier enters, Blasting Station and Healer of the Pride trigger.",
+      "Resolve the Healer of the Pride trigger, causing you to gain 2 life.",
+      "Resolve the Blasting Station trigger, untapping it.",
+      "Repeat."
+    ]
+  ],
+  "1987-2493-2792": [
+    [
+      "Ghostly Flicker in your hand",
+      "Great Whale on the battlefield",
+      "Archaeomancer on the battlefield",
+      "You control up to seven lands that can tap to produce at least {2}{U}."
+    ],
+    "",
+    [
+      "Activate up to seven lands by tapping them, adding at least {2}{U}.",
+      "Cast Ghostly Flicker by paying {2}{U}, blinking Archaeomancer and Great Whale.",
+      "When Archaeomancer and Great Whale enter the battlefield, their abilities trigger.",
+      "Resolve the Archaeomancer trigger, returning Ghostly Flicker to your hand from your graveyard.",
+      "Resolve the Great Whale trigger, untapping up to seven lands.",
+      "Repeat.",
+      "If you control seven lands that can tap to produce at least {3}{U}, this combo nets infinite mana, and you may blink any other permanent besides Great Whale."
+    ]
+  ],
+  "661-1976-3685-4659": [
+    [
+      "Krark-Clan Ironworks on the battlefield",
+      "Spine of Ish Sah on the battlefield",
+      "Sculpting Steel in your hand",
+      "Etherium Sculptor on the battlefield"
+    ],
+    "{2}",
+    [
+      "Cast Sculpting Steel by paying {2} due to Etherium Sculptor. Choose to have it enter as a copy of Spine of Ish Sah.",
+      "When Sculpting Steel enters, its first ability triggers, destroying a permanent.",
+      "Activate Krark-Clan Ironworks by sacrificing Sculpting Steel, adding {C}{C}.",
+      "Sculpting Steel's second ability triggers, returning it from your graveyard to your hand.",
+      "Repeat."
+    ]
+  ],
+  "575-1207-5256": [
+    [
+      "Yedora, Grave Gardener on the battlefield",
+      "Ambush Commander on the battlefield",
+      "Altar of Dementia on the battlefield",
+      "You control at least one additional nontoken Forest."
+    ],
+    "",
+    [
+      "Activate Altar of Dementia by sacrificing a nontoken Forest, which is a creature due to Ambush Commander.",
+      "When the Forest dies, Yedora triggers, returning the Forest from your graveyard to the battlefield face down as a Forest land.",
+      "Resolve the Altar of Dementia ability, causing target player to mill cards equal to the sacrificed creature's power.",
+      "Repeat."
+    ]
+  ],
+  "24-220-1640": [
+    [
+      "Wheel of Misfortune in your hand",
+      "Pariah's Shield on the battlefield (attached to Brash Taunter)",
+      "Brash Taunter on the battlefield"
+    ],
+    "{2}{R}",
+    [
+      "Cast Wheel of Misfortune by paying {2}{R}, choosing an arbitrarily large number and having Wheel of Misfortune deal that much damage to Brash Taunter instead of you due to Pariah's Shield if you chose the largest number.",
+      "Brash Taunter triggers, dealing that much damage to an applicable target."
+    ]
+  ],
+  "575-1207-6620": [
+    [
+      "Yedora, Grave Gardener on the battlefield",
+      "Ambush Commander on the battlefield",
+      "Sylvan Safekeeper on the battlefield",
+      "You control at least one additional nontoken Forest."
+    ],
+    "",
+    [
+      "Activate Sylvan Safekeeper by sacrificing a nontoken Forest, which is a creature due to Ambush Commander.",
+      "When the Forest dies, Yedora triggers, returning the Forest from your graveyard to the battlefield face down as a Forest land.",
+      "Repeat.",
+      "Resolve all Sylvan Safekeeper abilities."
+    ]
+  ],
+  "1228-4513": [
+    [
+      "Goblin Sharpshooter on the battlefield",
+      "Saryth, the Viper's Fang on the battlefield",
+      "Gorgon's Head attached to Goblin Sharpshooter.",
+      "Goblin Sharpshooter does not have summoning sickness."
+    ],
+    "",
+    [
+      "Activate Goblin Sharpshooter by tapping it, dealing 1 damage to target creature.",
+      "That creature dies from lethal damage due to Goblin Sharpshooter's deathtouch ability.",
+      "Goblin Sharpshooter triggers, untapping itself.",
+      "Repeat for each creature opponents control and whenever an opponent controls a creature."
+    ]
+  ],
+  "1778-2626-4986-5256": [
+    [
+      "Teshar, Ancestor's Apostle on the battlefield",
+      "Salvager of Ruin on the battlefield",
+      "Memnite on the battlefield",
+      "Altar of Dementia on the battlefield"
+    ],
+    "",
+    [
+      "Activate Altar of Dementia by sacrificing Memnite.",
+      "Activate Salvager of Ruin by sacrificing it, returning Memnite from your graveyard to your hand.",
+      "Cast Memnite by paying {0}.",
+      "Teshar triggers, returning Salvager of Ruin from your graveyard to the battlefield.",
+      "Repeat."
+    ]
+  ],
+  "1624-2852": [
+    [
+      "Near-Death Experience on the battlefield",
+      "Doom Whisperer on the battlefield",
+      "You have an odd life total."
+    ],
+    "",
+    [
+      "On the end step prior to your turn, activate Doom Whisperer by paying 2 life, causing you to surveil 2.",
+      "Repeat step 1 until you have one life.",
+      "At the beginning of your upkeep, Near-Death Experience triggers, causing you to win the game."
+    ]
+  ],
+  "4050-6012--5--195": [
+    [
+      "Phyrexian Altar on the battlefield",
+      "Reluctant Role Model on the battlefield",
+      "Persist Creature on the battlefield",
+      "Increases +1/+1 Counter Placement but not -1/-1 on the battlefield",
+      "At least one persist creature has a +1/+1 counter on it."
+    ],
+    "",
+    [
+      "Activate Phyrexian Altar by sacrificing the persist creature that has a +1/+1 counter on it, adding one mana of any color.",
+      "When that creature dies, its persist ability and Reluctant Role Model trigger.",
+      "Resolve Reluctant Role Model's ability, putting at least two +1/+1 counters onto the surviving persist creature due to the counter-increasing effect.",
+      "If that creature had a -1/-1 counter on it, remove that and one of the +1/+1 counters from it as a state-based action.",
+      "Resolve the persist ability from step 2, returning the persist creature from your graveyard to the battlefield with a -1/-1 counter.",
+      "Repeat."
+    ]
+  ],
+  "1957-4050-7452--204": [
+    [
+      "Veinwitch Coven on the battlefield",
+      "Cauldron of Essence on the battlefield",
+      "Phyrexian Altar on the battlefield",
+      "One-drop creature with a second body on the battlefield"
+    ],
+    "",
+    [
+      "Activate Phyrexian Altar by sacrificing the one-drop creature, adding {B}.",
+      "When that creature dies, it and Cauldron of Essence trigger.",
+      "Resolve the creature's ability, creating a creature token.",
+      "Resolve the Cauldron of Essence ability, gaining at least one life and causing at least one opponent to lose at least one life.",
+      "When you gain life, Veinwitch Coven triggers, causing you to pay {B} to return the one-drop creature from your graveyard to your hand.",
+      "Activate Phyrexian Altar by sacrificing the token creature, adding one colored mana.",
+      "Cast the creature by paying one mana.",
+      "Repeat."
+    ]
+  ],
+  "5686-7841--5": [
+    [
+      "Shilgengar, Sire of Famine on the battlefield",
+      "Darksteel Angel on the battlefield",
+      "Persist Creature on the battlefield"
+    ],
+    "",
+    [
+      "Activate Shilgengar by sacrificing the creature with persist.",
+      "When that creature dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to Darksteel Angel",
+      "Resolve the Shilgengar ability.",
+      "Repeat."
+    ]
+  ],
+  "167-864-4050": [
+    [
+      "Not Dead After All in your hand",
+      "Phyrexian Altar on the battlefield",
+      "Eternal Witness on the battlefield"
+    ],
+    "{B}",
+    [
+      "Cast Not Dead After All by paying {B}, targeting Eternal Witness.",
+      "Activate Phyrexian Altar by sacrificing Eternal Witness, adding {B}.",
+      "When Eternal Witness dies, it and any Wicked Role tokens that may be attached to it trigger.",
+      "If applicable, resolve the Wicked Role trigger, causing each opponent to lose 1 life.",
+      "Resolve the Eternal Witness trigger, returning it from your graveyard to the battlefield tapped, and attaching a Wicked Role token to it.",
+      "When Eternal Witness enters the battlefield, it triggers, returning Not Dead After All to your hand from your graveyard.",
+      "Repeat."
+    ]
+  ],
+  "880-3875-7201": [
+    [
+      "Perilous Forays on the battlefield",
+      "Tireless Provisioner on the battlefield",
+      "Sapling Nursery on the battlefield",
+      "You control an additional creature."
+    ],
+    "{1}",
+    [
+      "Activate Perilous Forays by paying {1} and sacrificing a creature, causing you to search your library for a land card with a basic land type and put it onto the battlefield tapped.",
+      "When the land enters the battlefield Tireless Provisioner and Sapling Nursery trigger.",
+      "Resolve the Tireless Provisioner trigger, creating a Treasure token.",
+      "Activate the Treasure by tapping and sacrificing it, adding {1}.",
+      "Resolve the Sapling Nursery trigger, creating a creature token.",
+      "Repeat."
+    ]
+  ],
+  "618-2034-3817": [
+    [
+      "Kiki-Jiki, Mirror Breaker on the battlefield",
+      "Sister Hospitaller on the battlefield",
+      "Ashnod's Altar on the battlefield"
+    ],
+    "",
+    [
+      "Activate Kiki-Jiki by tapping it, targeting Sister Hospitaller",
+      "Holding priority, activate Ashnod's Altar by sacrificing Kiki-Jiki",
+      "Resolve the Kiki-Jiki ability, creating a token copy of Sister Hospitaller with haste.",
+      "When the Sister Hospitaller token enters, it triggers, returning Kiki-JIki from your graveyard to the battlefield and causing you to gain 5 life",
+      "Repeat."
+    ]
+  ],
+  "1495-4120-6627": [
+    [
+      "Vigor on the battlefield",
+      "The Earth Crystal on the battlefield",
+      "Triskelion on the battlefield (with a +1/+1 counter on it)",
+      "Triskelion has a +1/+1 counter on it."
+    ],
+    "",
+    [
+      "Activate Triskelion by removing a +1/+1 counter on it, targeting itself, but putting two +1/+1 counters on it due to Vigor.",
+      "Activate Triskelion by removing a +1/+1 counter on it, dealing 1 damage to any target.",
+      "Repeat."
+    ]
+  ],
+  "2438-4186-6872": [
+    [
+      "Long Feng, Grand Secretariat on the battlefield",
+      "Scurry Oak on the battlefield",
+      "Carrion Feeder on the battlefield",
+      "You have a way to put a +1/+1 counter on Scurry Oak"
+    ],
+    "",
+    [
+      "Put a +1/+1 counter on Scurry Oak",
+      "Scurry Oak triggers, creating a creature token.",
+      "Activate Carrion Feeder by sacrificing the creature token.",
+      "When the creature token dies, Long Feng triggers, putting a +1/+1 counter on Scurry Oak.",
+      "Scurry Oak triggers, creating a creature token.",
+      "Resolve the Carrion Feeder ability.",
+      "Repeat from step 3."
+    ]
+  ],
+  "1938-2334-4200": [
+    [
+      "Glorious Protector on the battlefield",
+      "Icewind Stalwart in exile (exiled by Glorious Protector)",
+      "Soulherder on the battlefield"
+    ],
+    "",
+    [
+      "At the beginning of your end step, Soulherder's second ability triggers, blinking Glorious Protector.",
+      "Glorious Protector leaves and enters the battlefield, returning Icewind Stalwart from exile to the battlefield, and triggering Soulherder's first ability, as well as Icewind Stalwart and Glorious Protector's enters-the-battlefield abilities.",
+      "Resolve the Soulherder trigger, putting a +1/+1 counter on it.",
+      "Resolve the Glorious Protector trigger, exiling Icewind Stalwart until Glorious Protector enters the battlefield.",
+      "Soulherder's first ability triggers, putting a +1/+1 counter on itself.",
+      "Resolve the Icewind Stalwart trigger, blinking Glorious Protector.",
+      "Repeat from step 2."
+    ]
+  ],
+  "2583-3334-5668-5870": [
+    [
+      "Whirler Virtuoso on the battlefield",
+      "Guide of Souls on the battlefield",
+      "Lae'zel, Vlaakith's Champion on the battlefield",
+      "Aether Refinery on the battlefield",
+      "You have at least {E}{E}{E}."
+    ],
+    "",
+    [
+      "Activate Whirler Virtuoso by paying {E}{E}{E}, creating a 1/1 Thopter artifact creature token.",
+      "When the Thopter enters the battlefield, Guide of Souls triggers, causing you to get {E}{E}{E} and gain 1 life.",
+      "Repeat."
+    ]
+  ],
+  "1155-3263": [
+    ["Consulate Crackdown in your hand", "Mycosynth Lattice on the battlefield"],
+    "{5}",
+    [
+      "Cast Consulate Crackdown by paying {5}.",
+      "Consulate Crackdown enters the battlefield, exiling all permanents your opponent control until Consulate Crackdown leaves the battlefield."
+    ]
+  ],
+  "674-1563-2206-2557-5270": [
+    [
+      "Samwise Gamgee on the battlefield",
+      "Jaheira, Friend of the Forest on the battlefield",
+      "Syr Ginger, the Meal Ender in your graveyard",
+      "Gingerbrute in your hand",
+      "Parallel Lives on the battlefield"
+    ],
+    "{2}",
+    [
+      "Cast Gingerbrute by paying {1}.",
+      "When Gingerbrute enters the battlefield, Samwise triggers, creating two Food tokens.",
+      "Activate the two Foods by tapping them, adding {G}{G}.",
+      "Activate Samwise by sacrificing Gingerbrute and the two Foods, returning Syr Ginger to your hand from the battlefield.",
+      "Cast Syr Ginger by paying {2}.",
+      "When Syr Ginger enters the battlefield, Samwise triggers, creating two Food tokens.",
+      "Activate the two Food tokens by tapping them, adding {G}{G}.",
+      "Activate Samwise by sacrificing Syr Ginger and the two Foods, returning Gingerbrute to your hand from the battlefield.",
+      "Repeat."
+    ]
+  ],
+  "1741-4893-5900": [
+    [
+      "Cloud of Faeries on the battlefield",
+      "Lilysplash Mentor on the battlefield",
+      "Training Grounds on the battlefield",
+      "You control up to two lands that can tap to produce at least {G}{U}."
+    ],
+    "",
+    [
+      "Activate up to two lands by tapping them, adding at least {G}{U}.",
+      "Activate Lilysplash Mentor by paying {G}{U}, blinking Cloud of Faeries.",
+      "When Cloud of Faeries enters the battlefield, it triggers, untapping up to two lands.",
+      "Repeat."
+    ]
+  ],
+  "891-2921-7424": [
+    [
+      "Boonweaver Giant on the battlefield",
+      "Bartolomé del Presidio on the battlefield",
+      "Changing Loyalty on the battlefield (attached to Boonweaver Giant)"
+    ],
+    "",
+    [
+      "Activate Bartolomé del Presidio by sacrificing Boonweaver Giant",
+      "When Boonweaver Giant dies, Changing Loyalty triggers, returning Boonweaver Giant from your graveyard to the battlefield",
+      "When Boonweaver Giant enters, it triggers, returning Changing Loyalty from your graveyard to the battlefield attached to Boonweaver Giant.",
+      "Resolve the Bartolomé del Presidio ability from step 1.",
+      "Repeat."
+    ]
+  ],
+  "372-1734-1971": [
+    [
+      "Abdel Adrian, Gorion's Ward in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Fiend Hunter in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Yannik, Scavenging Sentinel in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Fiend Hunter must be exiled by Yannik, and Abdel Adrian must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)"
+    ],
+    "{0} plus the mana cost of the creature in your hand",
+    [
+      "Cast Abdel Adrian for its mana cost.",
+      "When Abdel Adrian enters, it exiles Yannik until Abdel Adrian leaves the battlefield. Resolve any additional effects of Abdel Adrian's ETB.",
+      "When Yannik leaves the battlefield, Fiend Hunter is returned from exile to the battlefield.",
+      "When Fiend Hunter enters, it exiles Abdel Adrian until Fiend Hunter leaves the battlefield. Resolve any additional effects of Fiend Hunter's ETB.",
+      "When Abdel Adrian leaves the battlefield, Yannik is returned from exile to the battlefield.",
+      "When Yannik enters, it exiles Fiend Hunter until Yannik leaves the battlefield. Resolve any additional effects of Yannik's ETB.",
+      "When Fiend Hunter leaves the battlefield, Abdel Adrian is returned from exile to the battlefield.",
+      "Repeat from step 2."
+    ]
+  ],
+  "659-1849-5231": [
+    [
+      "Krenko, Mob Boss on the battlefield",
+      "Thermopod on the battlefield",
+      "Mass Hysteria on the battlefield",
+      "You control a number of Goblins that is equal to or greater than six plus Krenko's commander tax."
+    ],
+    "",
+    [
+      "Activate Krenko by tapping it, creating a number of 1/1 Goblin creature tokens equal to the number of Goblins you control.",
+      "Activate Thermopod's second ability by sacrificing Krenko, adding {R}.",
+      "Choose to return Krenko to the command zone from your graveyard.",
+      "Activate Thermopod's second ability by sacrificing a Goblin, adding {R}.",
+      "Repeat step 4 until you have enough mana to cast Krenko.",
+      "Cast Krenko from the command zone by paying {2}{R}{R} plus commander tax.",
+      "Repeat."
+    ]
+  ],
+  "1479-2638-2841-6155": [
+    [
+      "Kodama of the East Tree on the battlefield",
+      "Ghost Town in your hand",
+      "Tireless Tracker on the battlefield",
+      "Arid Mesa on the battlefield",
+      "It is not your turn.",
+      "There is a land card in your library that can be fetched using Arid Mesa.",
+      "Your life total is at least 2."
+    ],
+    "",
+    [
+      "Fetch a land using Arid Mesa.",
+      "When the fetched land enters, Tireless Tracker and Kodama trigger.",
+      "Resolve the Kodama trigger, putting Ghost Town from your hand onto the battlefield.",
+      "When Ghost Town enters, Kodama and Tireless Tracker trigger.",
+      "Holding priority, activate Ghost Town's first abiltiy by tapping it, adding {C}.",
+      "Activate Ghost Town's second ability by paying {0}, returning it from the battlefield to your hand.",
+      "Resolve the Tireless Tracker from step 4, creating a token.",
+      "When the token enters, Kodama triggers, putting Ghost Town from your hand onto the battlefield.",
+      "When Ghost Town enters, Tireless Tracker triggers.",
+      "Repeat from step 5."
+    ]
+  ],
+  "1610-1981-2034-6752": [
+    [
+      "Darien, King of Kjeldor on the battlefield",
+      "Dingus Staff on the battlefield",
+      "Ashnod's Altar on the battlefield",
+      "Haliya, Guided by Light on the battlefield",
+      "You control another creature.",
+      "Your life total is 3 or higher."
+    ],
+    "",
+    [
+      "Activate Ashnod's Altar by sacrificing another creature, adding {C}{C}",
+      "When the creature dies, Dingus Staff triggers, dealing 2 damage to you.",
+      "Darien triggers, creating two 1/1 Soldier creature tokens.",
+      "When the Soldiers enter, Haliya triggers for each Soldier, causing you to gain 1 life twice",
+      "Repeat"
+    ]
+  ],
+  "3305-4681-5147": [
+    [
+      "Body Launderer on the battlefield",
+      "Karmic Guide on the battlefield",
+      "Goblin Bombardment on the battlefield"
+    ],
+    "",
+    [
+      "Activate Goblin Bombardment by sacrificing Karmic Guide.",
+      "When Karmic Guide dies, Body Launderer's first ability triggers, causing Body Launderer to connive.",
+      "Resolve the Goblin Bombardment ability.",
+      "Activate Goblin Bombardment by sacrificing Body Launderer.",
+      "When Body Launderer dies, its second ability triggers, returning Karmic Guide from your graveyard to the battlefield.",
+      "When Karmic Guide enters, it triggers, returning Body Launderer from your graveyard to the battlefield.",
+      "Resolve the Goblin Bombardment ability.",
+      "Repeat."
+    ]
+  ],
+  "1203-5016": [
+    [
+      "Fire Covenant in your hand",
+      "Spitemare on the battlefield",
+      "You have more life than an opponent."
+    ],
+    "{1}{B}{R}",
+    [
+      "Cast Fire Covenant by {1}{B}{R} and paying an amount of life equal to an opponent's life total, dealing that much damage to Spitemare.",
+      "Spitemare triggers, dealing that much damage to the opponent."
+    ]
+  ],
+  "3113-7124": [
+    [
+      "Bruce Banner // The Incredible Hulk on the battlefield (without summoning sickness)",
+      "Fire Whip on the battlefield (attached to The Incredible Hulk)",
+      "An opponent cannot block and kill The Incredible Hulk.",
+      "The Incredible Hulk has vigilance."
+    ],
+    "",
+    [
+      "Declare The Incredible Hulk as an attacker.",
+      "Holding priority, activate The Incredible Hulk by tapping it, dealing 1 damage to it.",
+      "The Incredible Hulk triggers, putting a +1/+1 counter on it, untapping it and giving you an additional combat phase after this one.",
+      "Repeat each combat phase."
+    ]
+  ],
+  "950-2605-4222": [
+    [
+      "Freed from the Real on the battlefield",
+      "Fatestitcher on the battlefield",
+      "Lotus Vale on the battlefield",
+      "Fatestitcher does not have summoning sickness.",
+      "Freed from the Real attached to Fatestitcher."
+    ],
+    "",
+    [
+      "Activate Lotus Vale by tapping it, adding {U}{U}{U}.",
+      "Activate Fatestitcher by tapping it, untapping Lotus Vale.",
+      "Activate Freed from the Real's last ability by paying {U}, untapping Fatestitcher.",
+      "Repeat any number of times.",
+      "Repeat steps with a different color for infinite mana of any color."
+    ]
+  ],
+  "876-6556-7070": [
+    [
+      "Monk Gyatso on the battlefield",
+      "Temur Battlecrier on the battlefield",
+      "Lightning Greaves on the battlefield",
+      "You control another nontoken creature.",
+      "You control at least two creatures with power 4 or greater."
+    ],
+    "",
+    [
+      "Activate Lightning Greaves's equip ability by paying {0}, targeting another nontoken creature you control.",
+      "Monk Gyatso triggers, airbending the targeted creature.",
+      "The Lightning Greaves ability fizzles due to no longer having a legal target.",
+      "Cast the creature from exile by paying {0} due to Temur Battlecrier.",
+      "Repeat."
+    ]
+  ],
+  "997-6012--5--195": [
+    [
+      "Woe Strider on the battlefield",
+      "Reluctant Role Model on the battlefield",
+      "Persist Creature on the battlefield",
+      "Increases +1/+1 Counter Placement but not -1/-1 on the battlefield",
+      "At least one persist creature has a +1/+1 counter on it."
+    ],
+    "",
+    [
+      "Activate Woe Strider by sacrificing the persist creature that has a +1/+1 counter on it.",
+      "When that creature dies, its persist ability and Reluctant Role Model trigger.",
+      "Resolve Reluctant Role Model's ability, putting at least two +1/+1 counters onto the surviving persist creature due to the counter-increasing effect.",
+      "If that creature had a -1/-1 counter on it, remove that and one of the +1/+1 counters from it as a state-based action.",
+      "Resolve the persist ability from step 2, returning the persist creature from your graveyard to the battlefield with a -1/-1 counter.",
+      "Resolve the Woe Strider ability from step 1.",
+      "Repeat."
+    ]
+  ],
+  "372-2556-5895": [
+    [
+      "Abdel Adrian, Gorion's Ward on the battlefield",
+      "Splash Portal in your hand",
+      "Mnemonic Wall in exile",
+      "You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Splash Portal exiled by Abdel Adrian.",
+      "Mnemonic Wall exiled by Abdel Adrian.",
+      "You have enough mana to cast Splash Portal."
+    ],
+    "",
+    [
+      "Cast Splash Portal by paying its mana cost, blinking Abdel Adrian.",
+      "Abdel Adrian leaves the battlefield, returning Mnemonic Wall and all other cards that were exiled with it to the battlefield.",
+      "Abdel Adrian and Mnemonic Wall trigger.",
+      "Resolve the Mnemonic Wall trigger, returning Splash Portal from your graveyard to your hand.",
+      "Holding priority, activate any number of nonland permanents you control by tapping them, adding at least enough mana to cast Splash Portal.",
+      "Resolve the Abdel Adrian trigger, exiling Mnemonic Wall and the mana-producing permanents until Abdel Adrian leaves the battlefield, and creating a 1/1 Soldier creature token for each permanent exiled this way.",
+      "Repeat."
+    ]
+  ],
+  "372-1309-3647": [
+    [
+      "Abdel Adrian, Gorion's Ward on the battlefield",
+      "Displace in your hand",
+      "Salvager of Secrets in exile (exiled by Abdel Adrian)",
+      "You have any number of other nonland permanents that enter the battlefield untapped, and that can collectively tap to produce enough mana to cast Displace exiled by Abdel Adrian."
+    ],
+    "{2}{U}",
+    [
+      "Cast Displace by paying its mana cost, blinking Abdel Adrian.",
+      "Abdel Adrian leaves the battlefield, returning Salvager of Secrets and all other cards that were exiled with it to the battlefield.",
+      "Abdel Adrian and Salvager of Secrets trigger.",
+      "Resolve the Salvager of Secrets trigger, returning Displace from your graveyard to your hand.",
+      "Holding priority, activate any number of nonland permanents you control by tapping them, adding at least enough mana to cast Displace.",
+      "Resolve the Abdel Adrian trigger, exiling Salvager of Secrets and the mana-producing permanents until Abdel Adrian leaves the battlefield, and creating a 1/1 Soldier creature token for each permanent exiled this way.",
+      "Repeat."
+    ]
+  ],
+  "624-2896-3518-5131": [
+    [
+      "Muldrotha, the Gravetide on the battlefield",
+      "Lion's Eye Diamond in your hand or in your graveyard",
+      "Necromancy in your hand or in your graveyard",
+      "Phantasmal Image in your hand or in your graveyard"
+    ],
+    "",
+    [
+      "Cast Lion's Eye Diamond from your graveyard using Muldrotha by paying {0}.",
+      "Activate Lion's Eye Diamond by sacrificing it and discarding your hand, adding three mana of any one color.",
+      "Cast Phantasmal Image by paying {1}{U}, causing it to enter (with an additional Illusion type and triggered ability) as a copy of Muldrotha.",
+      "Put the original Muldrotha into your graveyard due to the legend rule.",
+      "Cast Lion's Eye Diamond from your graveyard using the new Muldrotha by paying {0}.",
+      "Activate Lion's Eye Diamond by sacrificing it and discarding your hand, adding three mana of any one color.",
+      "Cast Necromancy by paying {2}{B}.",
+      "When Necromancy enters, it triggers, becoming an Aura and returning Muldrotha from the graveyard to the battlefield with Necromancy attached to it.",
+      "Put the copy of Muldrotha into your graveyard due to the legend rule.",
+      "Repeat."
+    ]
+  ],
+  "1395-5078-5705": [
+    [
+      "Sensei's Divining Top on the battlefield",
+      "Glaring Fleshraker on the battlefield",
+      "Elsha of the Infinite on the battlefield"
+    ],
+    "{1}",
+    [
+      "Activate Sensei's Divining Top by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library.",
+      "Cast Sensei's Divining Top from the top of your library by paying {1}.",
+      "Glaring Fleshraker's first ability and Elsha's prowess ability trigger.",
+      "Resolve the Elsha ability, giving it +1/+1 until end of turn.",
+      "Resolve the Glaring Fleshraker trigger, creating a 0/1 Eldrazi Spawn creature token.",
+      "When the Eldrazi Spawn enters, Glaring Fleshraker's second ability triggers, dealing 1 damage to each opponent.",
+      "Activate the Eldrazi Spawn by sacrificing it, adding {C}.",
+      "Repeat"
+    ]
+  ],
+  "4716-5641-7743": [
+    [
+      "Heroic Feast on the battlefield",
+      "Prosperous Innkeeper on the battlefield",
+      "Basking Broodscale on the battlefield",
+      "You have a way to gain life."
+    ],
+    "",
+    [
+      "Gain life.",
+      "Heroic Feast triggers, putting a +1/+1 counter on Basking Broodscale",
+      "Basking Broodscale triggers, creating a creature token.",
+      "When the creature token enters the battlefield, Prosperous Innkeeper triggers, causing you to gain life.",
+      "Repeat from step 2."
+    ]
+  ],
+  "2525-4681-5256": [
+    [
+      "Karmic Guide in your graveyard",
+      "Body Double in your hand",
+      "Altar of Dementia on the battlefield"
+    ],
+    "{4}{U}",
+    [
+      "Cast Body Double by paying {4}{U}, choosing to have it enter the battlefield as a copy of Karmic Guide.",
+      "When Body Double enters the battlefield, it triggers, targeting Karmic Guide.",
+      "Holding priority, activate Altar of Dementia by sacrificing Body Double.",
+      "Resolve the Body Double trigger, returning Karmic Guide from your graveyard to the battlefield.",
+      "When Karmic Guide enters the battlefield, it triggers, targeting Body Double.",
+      "Holding priority, activate Altar of Dementia by sacrificing Karmic Guide.",
+      "Resolve the Karmic Guide trigger, returning Body Double from your graveyard to the battlefield as a copy of Karmic Guide.",
+      "Repeat from step 2."
+    ]
+  ],
+  "280-2248-7857": [
+    [
+      "Golgari Rot Farm in your hand",
+      "Skyshroud Ranger on the battlefield (without summoning sickness)",
+      "Elven Raft-Steerer on the battlefield"
+    ],
+    "",
+    [
+      "Activate Skyshroud Ranger by tapping it, putting Golgari Rot Farm from your hand onto the battlefield.",
+      "When Golgari Rot Farm enters the battlefield, it and Elven Raft-Steerer trigger.",
+      "Resolve the Golgari Rot Farm trigger, returning itself from the battlefield to your hand.",
+      "Resolve the Elven Raft-Steerer trigger, untapping Skyshroud Ranger.",
+      "Repeat."
+    ]
+  ],
+  "392-3528-3976": [
+    [
+      "Magar of the Magic Strings on the battlefield",
+      "Rise of the Eldrazi in your hand",
+      "Birgi, God of Storytelling // Harnfel, Horn of Bounty on the battlefield",
+      "An opponent cannot block creatures you control."
+    ],
+    "{1}{B}{R}",
+    [
+      "Activate Harnfel by discarding Rise of the Eldrazi.",
+      "Activate Magar by paying {1}{R}{B}, noting Rise of the Eldrazi and putting it face down on the battlefield as a 3/3 creature.",
+      "During your next turn, deal combat damage to an opponent using the 3/3 creature that has Rise of the Eldrazi noted.",
+      "The creature triggers, casting a copy of Rise of the Eldrazi without paying its mana cost.",
+      "Resolve the Rise of the Eldrazi copy, causing you to take an extra turn after this one.",
+      "Repeat from step 3 during each turn."
+    ]
+  ],
+  "628-2292-3108": [
+    [
+      "Mikaeus, the Unhallowed on the battlefield",
+      "Viscera Seer on the battlefield",
+      "Grim Poppet on the battlefield (without a +1/+1 counter on it)"
+    ],
+    "",
+    [
+      "Activate Viscera Seer by sacrificing Grim Poppet.",
+      "When Grim Poppet dies, its undying ability triggers, returning it from your graveyard to the battlefield without a +1/+1 counter on it due to its replacement effect.",
+      "Resolve the Viscera Seer ability",
+      "Repeat."
+    ]
+  ],
+  "2281-4050-5925": [
+    [
+      "Saffi Eriksdotter on the battlefield",
+      "Jackdaw Savior on the battlefield",
+      "Phyrexian Altar on the battlefield"
+    ],
+    "",
+    [
+      "Activate Saffi by sacrificing it, targeting Jackdaw Savior.",
+      "Activate Phyrexian Altar by sacrificing Jackdaw Savior, adding one mana of any color.",
+      "When Jackdaw Savior dies, it and Saffi trigger.",
+      "Resolve the Jackdaw Savior trigger, returning Saffi from your graveyard to the battlefield.",
+      "Resolve the Saffi trigger, returning Jackdaw Savior from your graveyard to the battlefield.",
+      "Repeat."
+    ]
+  ],
+  "215-2404-7781": [
+    [
+      "Woodcaller Automaton in your hand",
+      "Temur Sabertooth on the battlefield",
+      "Gaea's Cradle on the battlefield (without summoning sickness)",
+      "You control at least six creatures."
+    ],
+    "",
+    [
+      "Activate Gaea's Cradle by tapping it, adding at least six {G}.",
+      "Cast Woodcaller Automaton for its prototype cost by paying {2}{G}{G}.",
+      "When Woodcaller Automaton enters, it triggers, causing Gaea's Cradle to become a creature and untapping it.",
+      "Activate Temur Sabertooth by paying {1}{G}, returning Woodcaller Automaton from the battlefield to your hand.",
+      "Repeat."
+    ]
+  ],
+  "2178-4050-5698": [
+    [
+      "Ulamog's Dreadsire on the battlefield",
+      "Thornbite Staff on the battlefield",
+      "Phyrexian Altar on the battlefield",
+      "Thornbite Staff attached to Ulamog's Dreadsire.",
+      "Ulamog's Dreadsire does not have summoning sickness."
+    ],
+    "",
+    [
+      "Activate Ulamog's Dreadsire by tapping it, creating a 10/10 Eldrazi creature tokens.",
+      "Activate Phyrexian Altar by sacrificing the Eldrazi token, adding one mana of any color.",
+      "When the Eldrazi token dies, Ulamog's Dreadsire triggers, untapping Ulamog's Dreadsire.",
+      "Repeat."
+    ]
+  ],
+  "2781-4590-6867": [
+    [
+      "Commander Liara Portyr on the battlefield",
+      "Appa, Steadfast Guardian in your hand",
+      "Felidar Guardian on the battlefield",
+      "You control at least two creatures that can attack this turn."
+    ],
+    "{2}{W}{W}",
+    [
+      "Declare two creatures as attackers, ensuring to attack two different opponents. Commander Liara Portyr triggers, causing spells you cast from exile this turn to cost {2} less to cast.",
+      "Cast Appa by paying its mana cost.",
+      "When Appa enters, it triggers, exiling Felidar Guardian with the ability to cast it from exile later.",
+      "Cast Felidar Guardian from exile by paying {0} due to Commander Liara Portyr.",
+      "When Felidar Guardian enters, it triggers, blinking Appa",
+      "Repeat from step 3."
+    ]
+  ],
+  "1479-3147-7705": [
+    [
+      "Kodama of the East Tree on the battlefield",
+      "Azorius Chancery in your hand",
+      "Mole Man, Moloid Master on the battlefield"
+    ],
+    "",
+    [
+      "Play Azorius Chancery.",
+      "When Azorius Chancery enters the battlefield, it, Mole Man, and Kodama of the East Tree trigger.",
+      "Resolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.",
+      "Resolve the Azorius Chancery trigger, returning it from the battlefield to your hand.",
+      "Resolve the Mole Man trigger, creating a token.",
+      "When the token enters the battlefield, Kodama of the East Tree triggers, putting Azorius Chancery from your hand onto the battlefield.",
+      "When Azorius Chancery enters the battlefield, it and Mole Man trigger.",
+      "Repeat from step 4."
+    ]
+  ],
+  "1274-2086-2438": [
+    [
+      "Kitchen Finks on the battlefield (without a -1/-1 counter on it)",
+      "Heliod, Sun-Crowned on the battlefield",
+      "Carrion Feeder on the battlefield"
+    ],
+    "",
+    [
+      "Activate Carrion Feeder by sacrificing Kitchen Finks.",
+      "When Kitchen Finks dies, its persist ability triggers, returning Kitchen Finks from your graveyard to the battlefield with a -1/-1 counter on it.",
+      "When Kitchen Finks enters the battlefield, it triggers, causing you to gain 2 life.",
+      "Heliod triggers, putting a +1/+1 counter on Kitchen Finks.",
+      "Resolve the Carrion Feeder ability.",
+      "Repeat."
+    ]
+  ],
+  "4871-6291-6797": [
+    [
+      "Pitiless Plunderer on the battlefield",
+      "Phantom Train on the battlefield",
+      "Stridehangar Automaton on the battlefield",
+      "You control another creature."
+    ],
+    "",
+    [
+      "Activate Phantom Train by sacrificing another creature.",
+      "When the creature dies, Pitiless Plunderer triggers, creating a Treasure token and a 1/1 Thopter artifact creature token.",
+      "Resolve the Phantom Train ability.",
+      "Repeat."
+    ]
+  ],
+  "4013-5296": [
+    ["Workhorse on the battlefield", "Eldrazi Displacer on the battlefield"],
+    "{2}{C}",
+    [
+      "Activate Eldrazi Displacer by paying {2}{C}, blinking Workhorse, which enters the battlefield with four +1/+1 counters on it.",
+      "Activate Workhorse three times by removing three +1/+1 counters from it, adding {2}{C}.",
+      "Repeat."
+    ]
+  ],
+  "1971-3086-3742": [
+    [
+      "Yannik, Scavenging Sentinel in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Lagrella, the Magpie in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Phantom Steed in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Phantom Steed must be exiled by Yannik, and Lagrella must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)"
+    ],
+    "{G}{W}{U} plus enough mana to pay for commander tax, if applicable and {0} plus the mana cost of the creature in your hand",
+    [
+      "Cast Lagrella by paying {G}{W}{U} and commander tax, if applicable.",
+      "Lagrella enters the battlefield, exiling Phantom Steed.",
+      "Phantom Steed leaves the battlefield, causing Yannik to be returned to the battlefield from exile.",
+      "Yannik enters the battlefield, exiling Lagrella and distributing two +1/+1 counters among any number of target creatures.",
+      "If Lagrella is your commander, choose not to return it to the command zone.",
+      "Lagrella leaves the battlefield, causing Phantom Steed to be returned to the battlefield from exile with two +1/+1 counters on it.",
+      "Phantom Steed enters the battlefield, exiling Yannik.",
+      "Yannik leaves the battlefield, causing Lagrella to be returned to the battlefield from exile.",
+      "Repeat from step 2.",
+      "Cast Lagrella for its mana cost.",
+      "When Lagrella enters, it exiles Yannik until Lagrella leaves the battlefield. Resolve any additional effects of Lagrella's ETB.",
+      "When Yannik leaves the battlefield, Phantom Steed is returned from exile to the battlefield.",
+      "When Phantom Steed enters, it exiles Lagrella until Phantom Steed leaves the battlefield. Resolve any additional effects of Phantom Steed's ETB.",
+      "When Lagrella leaves the battlefield, Yannik is returned from exile to the battlefield.",
+      "When Yannik enters, it exiles Phantom Steed until Yannik leaves the battlefield. Resolve any additional effects of Yannik's ETB.",
+      "When Phantom Steed leaves the battlefield, Lagrella is returned from exile to the battlefield.",
+      "Repeat from step 2."
+    ]
+  ],
+  "618-7220": [
+    ["Kiki-Jiki, Mirror Breaker on the battlefield", "Glamermite on the battlefield"],
+    "",
+    [
+      "Activate Kiki-Jiki by tapping it, creating a token copy of Glamermite with haste.",
+      "When the Glamermite token enters, it triggers, untapping Kiki-Jiki",
+      "Repeat."
+    ]
+  ],
+  "3054-4050-4976": [
+    [
+      "Oathsworn Vampire on the battlefield",
+      "Phyrexian Altar on the battlefield",
+      "Open the Graves on the battlefield",
+      "You have gained life this turn."
+    ],
+    "",
+    [
+      "Activate Phyrexian Altar by sacrificing Oathsworn Vampire, adding {B}.",
+      "When Oathsworn Vampire dies, Open the Graves triggers, creating a creature token.",
+      "Activate Phyrexian Altar by sacrificing the creature token, adding {1}.",
+      "Cast Oathsworn Vampire from your graveyard by paying {1}{B}.",
+      "Repeat."
+    ]
+  ],
+  "151-2825": [
+    [
+      "Elite Arcanist on the battlefield (without summoning sickness)",
+      "To Arms! in exile (exiled by Elite Arcanist)",
+      "Creatures you control can tap to produce at least {2}."
+    ],
+    "",
+    [
+      "Activate any number of creatures by tapping it, adding at least {2}.",
+      "Activate Elite Arcanist by paying {2} and tapping it, copying To Arms! and casting the copy without paying its mana cost.",
+      "Resolve the copy of To Arms!, untapping all creatures you control and causing you to draw a card.",
+      "Repeat."
+    ]
+  ],
+  "1971-3086-5887": [
+    [
+      "Yannik, Scavenging Sentinel in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Lagrella, the Magpie in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Werefox Bodyguard in your hand or on the battlefield or in exile (Exiled by the creature on the battlefield)",
+      "Werefox Bodyguard must be exiled by Lagrella, and Yannik must begin in hand. (This starting order is not fixed, and their initial positions may be interchanged as necessary.)"
+    ],
+    "{0} plus the mana cost of the creature in your hand",
+    [
+      "Cast Yannik for its mana cost.",
+      "When Yannik enters, it exiles Lagrella until Yannik leaves the battlefield. Resolve any additional effects of Yannik's ETB.",
+      "When Lagrella leaves the battlefield, Werefox Bodyguard is returned from exile to the battlefield.",
+      "When Werefox Bodyguard enters, it exiles Yannik until Werefox Bodyguard leaves the battlefield. Resolve any additional effects of Werefox Bodyguard's ETB.",
+      "When Yannik leaves the battlefield, Lagrella is returned from exile to the battlefield.",
+      "When Lagrella enters, it exiles Werefox Bodyguard until Lagrella leaves the battlefield. Resolve any additional effects of Lagrella's ETB.",
+      "When Werefox Bodyguard leaves the battlefield, Yannik is returned from exile to the battlefield.",
+      "Repeat from step 2."
+    ]
+  ],
+  "178-1849-3259": [
+    [
+      "Breath of Fury on the battlefield (attached to another creature you control )",
+      "Mass Hysteria on the battlefield",
+      "Adeline, Resplendent Cathar on the battlefield",
+      "An opponent cannot block creatures you control."
+    ],
+    "",
+    [
+      "Declare the creature with Breath of Fury attached and Adeline as attackers.",
+      "Adeline triggers, creating a creature token.",
+      "Deal combat damage using the creature that has Breath of Fury attached.",
+      "Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to the creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one.",
+      "Repeat each combat phase."
+    ]
+  ],
+  "2919-5641-6097": [
+    [
+      "Archangel of Thune on the battlefield",
+      "Hinterland Sanctifier on the battlefield",
+      "Basking Broodscale on the battlefield",
+      "You have a way to put a +1/+1 counter on Basking Broodscale."
+    ],
+    "",
+    [
+      "Put a +1/+1 counter on Basking Broodscale.",
+      "Basking Broodscale triggers, creating a 0/1 Eldrazi Spawn creature token.",
+      "When the Eldrazi Spawn enters the battlefield, Hinterland Sanctifier triggers, causing you to gain 1 life.",
+      "Archangel of Thune triggers, putting a +1/+1 counter on each creature you control.",
+      "Repeat from step 2."
+    ]
+  ],
+  "4644-7786": [
+    [
+      "Hawkeye's Bow on the battlefield (attached to Tidewater Minion)",
+      "Tidewater Minion on the battlefield (without summoning sickness)"
+    ],
+    "",
+    [
+      "Activate Tidewater Minion by tapping it, targeting itself.",
+      "Hawkeye's Bow triggers, dealing 1 damage to each opponent.",
+      "Resolve the Tidewater Minion ability, untapping it.",
+      "Repeat."
+    ]
+  ],
+  "5365-6010": [
+    [
+      "Lonis, Genetics Expert on the battlefield",
+      "Builder's Talent on the battlefield (is level 2 or higher)",
+      "You have a way to put a +1/+1 counter on Lonis."
+    ],
+    "",
+    [
+      "Put a +1/+1 counter on Lonis.",
+      "Lonis's second ability triggers, creating a Clue token.",
+      "When the Clue enters the battlefield, Builder's Talent's second ability triggers, putting a +1/+1 counter on Lonis.",
+      "Repeat from step 2."
+    ]
+  ],
+  "3277-5352": [
+    [
+      "Doppelgang in your hand",
+      "Izzet Chronarch on the battlefield",
+      "There are four permanents on the battlefield that can collectively tap to produce at least {2}{G}{U}."
+    ],
+    "{15}{G}{U}",
+    [
+      "Cast Doppelgang by paying {15}{G}{U}, creating five token copies of Izzet Chronarch and of the four mana-producing permanents.",
+      "When the Izzet Chronarch tokens enter the battlefield, they trigger, returning Doppelgang and up to four other instant or sorcery cards from your graveyard to your hand.",
+      "Activate seventeen of the mana-producing permanent tokens by tapping them, adding at least {15}{G}{U}.",
+      "Repeat.",
+      "Once you have infinite tokens and mana, you may instead target any other permanents using Doppelgang."
+    ]
+  ],
+  "1129-1268": [
+    [
+      "Harabaz Druid on the battlefield (without summoning sickness)",
+      "Crab Umbra on the battlefield (attached to Harabaz Druid)",
+      "You control at least four Allies."
+    ],
+    "",
+    [
+      "Activate Harabaz Druid by tapping it, adding at least {U}{U}{U}{U}.",
+      "Activate Crab Umbra by paying {2}{U}, untapping Harabaz Druid.",
+      "Repeat."
+    ]
+  ],
+  "3525-4137": [
+    [
+      "Weaver of Blossoms // Blossom-Clad Werewolf on the battlefield",
+      "Pemmin's Aura on the battlefield",
+      "Pemmin's Aura attached to Weaver of Blossoms.Weaver of Blossoms does not have summoning sickness."
+    ],
+    "",
+    [
+      "Activate Blossom-Clad Werewolf by tapping it, adding {U}{U}.",
+      "Activate Pemmin's Aura by paying {U}, untapping Blossom-Clad Werewolf.",
+      "Repeat."
+    ]
+  ],
+  "2782-7299": [
+    [
+      "Biorhythm in your hand",
+      "Nevinyrral, Urborg Tyrant on the battlefield",
+      "You have a way to kill Nevinyrral"
+    ],
+    "{7}{G}{G}",
+    [
+      "Kill Nevinyrral. When it dies, it triggers, causing you to pay {1} to destroy all artifacts, creatures and enchantments.",
+      "Cast Biorhythm by paying its mana cost, causing each player's life total to become equal to the number of creatures they control.",
+      "Each player that controls no creatures loses the game due to having 0 life."
+    ]
+  ]
+}
